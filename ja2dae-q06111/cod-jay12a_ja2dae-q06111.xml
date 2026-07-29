@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 12</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 12</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="762"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja2dae-q06111"><!-- dae-c12 -->
+        <head xml:id="ja2dae-q06111-Hd1e101">Caput 12</head>
+        <head xml:id="ja2dae-q06111-Hd1e103" type="question-title">
+          Utrum in aliis casibus praeterquam in 
+          haeresi deponi possit summus pontifex
+   </head>
+        <p xml:id="ja2dae-q06111-d1e106">
+          <lb ed="#C" n="37"/>¶ Duodecimum capitulum in quo 
+          inqui<lb ed="#C" n="38" break="no"/>ritur vtrum in aliis casibus preterquam in 
+          here<lb ed="#C" n="39" break="no"/>si deponi possit summus pontifex.
+        </p>
+        <p xml:id="ja2dae-q06111-d1e115">
+          <lb ed="#C" n="40"/>VIDENDVM EST 
+          CONSE<lb ed="#C" n="41" break="no"/>quenter an possit summus 
+          pon<lb ed="#C" n="42" break="no"/>tifex puniri depositione propter 
+          <lb ed="#C" n="43"/>aliud crimen ab heresi. Circa quam 
+          <lb ed="#C" n="44"/>materiam predictus frater Thomas a. xxv. 
+          <lb ed="#C" n="45"/>ca. inclusiue ad finem vsque tenet quod non: vnde 
+          <lb ed="#C" n="46"/>fundamentum eius in. xxv. ca. est quod non po¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>test in aliquo casu deponi nisi in casu 
+          detci<lb ed="#C" n="48" break="no"/>minato lege diuina. Casus autem heresis in 
+          <lb ed="#C" n="49"/>sacra scriptura plerisque locis est 
+          determina<lb ed="#C" n="50" break="no"/>tus: vt patet ad gala id it vbi de heretico 
+          dici<lb ed="#C" n="51" break="no"/>tur anathema sit id est separatum. &amp; secundo ad 
+          <lb ed="#C" n="52"/>Tessals. tertio. subtrahatis vos. &amp; secundo ad 
+          <lb ed="#C" n="53"/>Corin. sexto. nolite iugum ducere. &amp; 
+          secun<lb ed="#C" n="54" break="no"/>do lo. ii. Nolite recipere nec ei aue dixeritis. 
+          <lb ed="#C" n="55"/>Et ad Titum tertio. de vita / in quibus 
+          omni<lb ed="#C" n="56" break="no"/>bus auctoritatibus significatur hereticum 
+          <lb ed="#C" n="57"/>hominem esse separandum &amp; 
+          excommuni<lb ed="#C" n="58" break="no"/>candum. &amp; nullus est alius casus exceptus. quod 
+          <lb ed="#C" n="59"/>patet ex sententia saluatoris. Mathei. xxiii. 
+          <lb ed="#C" n="60"/>Super cathedram Movsi sederunt scribe &amp; 
+          <lb ed="#C" n="61"/>pharisei. Omnia ergo quecumque dixerint 
+          faci<lb ed="#C" n="62" break="no"/>te: secundum autem opera eorum nolite 
+          fa<lb ed="#C" n="63" break="no"/>cere. vbi dominus aperte statuit subditos 
+          <lb ed="#C" n="64"/>debere audire prelatos male vite &amp; bone 
+          <lb ed="#C" n="65"/>doctrine. Constat autem quod doctrina ad 
+          fi<lb ed="#C" n="66" break="no"/>dem spectat. Vita autem &amp; opera ad malos 
+          <lb ed="#C" n="67"/>mores aliorum criminum. &amp; confirmatur 
+          <lb ed="#C" n="68"/>ex sententia Petri in prima epistola. cap. 
+          se<lb ed="#C" n="69" break="no"/>cundo. obedite prepositis vestris: non tan 
+          <lb ed="#C" n="70"/>tum bonis sed etiam discolis. Et pro amplio 
+          <lb ed="#C" n="71"/>ri probatione supponit in. xx vi. cap. quod ad 
+          <lb ed="#C" n="72"/>hoc quod potestas ista ecclesiastica 
+          coniunga<lb ed="#C" n="73" break="no"/>tur cum aliquo supposito alique disposito 
+          <lb ed="#C" n="74"/>nes requiruntur in illo supposito de 
+          neces<lb ed="#C" n="75" break="no"/>sitate simpliciter. &amp; alique de bene esse. requi 
+          <lb ed="#C" n="76"/>site de necessitate simpliciter sunt due 
+          scili<lb ed="#C" n="77" break="no"/>cet esse voluntarium &amp; esse christianum. numquam 
+          <lb ed="#C" n="78"/>enim aliquis quantuncunque electus est papa 
+          <lb ed="#C" n="79"/>nisi consentiat. &amp; similiter non est papa 
+          ni<lb ed="#C" n="80" break="no"/>si sit membrum Christi. Secunda dispositio 
+          <lb ed="#C" n="81"/>exigitur de iure diuino. &amp; prima de iure 
+          na<lb ed="#C" n="82" break="no"/>ture. Requisite autem dispositiones ad bene 
+          <lb ed="#C" n="83"/>esse sunt boni mores / scientia ecclesiastica / 
+          <lb ed="#C" n="84"/>charitas / experientia regiminis / &amp; huiusmo 
+          <lb ed="#C" n="85"/>di. sine hiis enim Petrus electus &amp; si 
+          accep<lb ed="#C" n="86" break="no"/>tat est papa: quamuis malus. &amp; quia facilius 
+          <lb ed="#C" n="87"/>est destruere quam construere duabus simul 
+          requisi<lb ed="#C" n="88" break="no"/>tis necessario ad constructionem quaecunque earum 
+          <lb ed="#C" n="89"/>deficiat dissolui potest. Et ex his format 
+          ra<lb ed="#C" n="90" break="no"/>tionem ad probandum intentum hoc modo. sola 
+          <lb ed="#C" n="91"/>contraria conditionibus necessario 
+          requisi<lb ed="#C" n="92" break="no"/>tis ad esse pape reddunt papam deponibilem 
+          <pb ed="#P" n="763"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sed inter crimina sola infidelitas contrariatur 
+          <lb ed="#C" n="2"/>conditionibus necessa io requisitis ad esse 
+          <lb ed="#C" n="3"/>pape. ergo sc la infidelitas inter crimina red 
+          <lb ed="#C" n="4"/>dit papam deponibilem. prima propositio 
+          <lb ed="#C" n="5"/>patet ex hoc quod depositio est non esse 
+          pape<lb ed="#C" n="6" break="no"/>&amp; vnumquodque in suo esse perseuerat si 
+          con<lb ed="#C" n="7" break="no"/>trarium non superuenit. secunda autem 
+          pro<lb ed="#C" n="8" break="no"/>positio probata est: quia cetera vitia 
+          contra<lb ed="#C" n="9" break="no"/>riantur conditionibus requisitis ad bene 
+          <lb ed="#C" n="10"/>esse pape. Statim subdit hanc rationem / vel. 
+          <lb ed="#C" n="11"/>lem in statera poni &amp; non friuolas &amp; 
+          appa<lb ed="#C" n="12" break="no"/>rentes per accidentia vacantes: sed meo 
+          iu<lb ed="#C" n="13" break="no"/>dicio si in statera poneretur parui reperiretur 
+          <lb ed="#C" n="14"/>ponderis. fides enim non requiritur neces. 
+          <lb ed="#C" n="15"/>sario ad esse pape / cum effectus hereticus sit 
+          <lb ed="#C" n="16"/>adhuc papa apud ipsum. &amp; si eligatur here 
+          <lb ed="#C" n="17"/>ticus &amp; acceptet efficitur papa: sed solum 
+          re<lb ed="#C" n="18" break="no"/>quiritur necessario baptismalis carade. quo est 
+          <lb ed="#C" n="19"/>indelebilis cum consensu ex parte petri: 
+          er<lb ed="#C" n="20" break="no"/>go eque fortiter probaret sua ratio quod 
+          pro<lb ed="#C" n="21" break="no"/>heresi deponi non posset. &amp; mirum est 
+          quo<lb ed="#C" n="22" break="no"/>modo hanc rationem tam fortem reputaue 
+          <lb ed="#C" n="23"/>rit que equaliter probaret oppositum 
+          deter<lb ed="#C" n="24" break="no"/>minati per ipsum in capitulis immediate prae 
+          <lb ed="#C" n="25"/>cedentibus sicut propositum. insuper sicut 
+          <lb ed="#C" n="26"/>reperitur in sacris literis hominem hereticum 
+          <lb ed="#C" n="27"/>esse separandum seu excommunicandum: ita 
+          <lb ed="#C" n="28"/>&amp; pro aliis viciis hoc idem reperitur: vt id est 
+          <lb ed="#C" n="29"/>ad Corinthi. vii. Si his qui frater nominatur 
+          <lb ed="#C" n="30"/>inter vos est fornicator: aut auarus: aut ido 
+          <lb ed="#C" n="31"/>lis setuiens: aut maledicus: aut ebriosus: aut 
+          <lb ed="#C" n="32"/>rapax cum huiusmodi: nec cibum sumere. 
+          <lb ed="#C" n="33"/>E Christus innuit hominem esse 
+          excommu<lb ed="#C" n="34" break="no"/>nicandum pro quolibet mortali cui iuncta 
+          <lb ed="#C" n="35"/>est contumacia. Matthei. xviiim. quos 
+          pas<lb ed="#C" n="36" break="no"/>sus si glosauerit aduersarius de subditis 
+          ha<lb ed="#C" n="37" break="no"/>bentibus superiorem glosabo &amp; similiter 
+          <lb ed="#C" n="38"/>passus per eum allegatos de heretico. &amp; ad 
+          <lb ed="#C" n="39"/>dicta saluatoris &amp; petri conceditur quod 
+          quandiu<lb ed="#C" n="40" break="no"/>bene docent &amp; remanent prelati sunt 
+          audi<lb ed="#C" n="41" break="no"/>endi. ostenso ergo sufficienter eius 
+          opinio<lb ed="#C" n="42" break="no"/>nem non esse fundatam supra firmam petram 
+          <lb ed="#C" n="43"/>sed arenam pono hanc propositionem. 
+          sun<lb ed="#C" n="44" break="no"/>muis pontifex non solum deponi potest ab 
+          <lb ed="#C" n="45"/>ecclesia seu concilio pro heresi verumetiam 
+          <lb ed="#C" n="46"/>&amp; pro alio crimine notorio ecclesiam scan¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>dali: ante. probatur ista propositio ex his quam 
+          <lb ed="#C" n="48"/>ponuntur in epistola clementis ad iacobum. 
+          <lb ed="#C" n="49"/>refert enim petrum sibi dixisse cum eum 
+          insti<lb ed="#C" n="50" break="no"/>tueret neque enim iudicem aut cognitorem 
+          se<lb ed="#C" n="51" break="no"/>cularium causarum te hodie constitui voluit 
+          <lb ed="#C" n="52"/>Christus ne prefocatus presentibus 
+          homi<lb ed="#C" n="53" break="no"/>num curis non possis verbo dei vacare / &amp; 
+          <lb ed="#C" n="54"/>secundum veritatis regulam se cernere 
+          bo<lb ed="#C" n="55" break="no"/>nos a &amp; malis infra. si enim mundialibus 
+          cu<lb ed="#C" n="56" break="no"/>ris fueris occupatus teipsum decipies &amp; eos 
+          <lb ed="#C" n="57"/>qui te audiunt. non enim poteris que ad 
+          <lb ed="#C" n="58"/>salutem pertinent plenius singulis 
+          quibus<lb ed="#C" n="59" break="no"/>quod distinguere / &amp; ex eo fiet vt &amp; tutanquam non 
+          <lb ed="#C" n="60"/>docueris que ad salutem hominum 
+          perti<lb ed="#C" n="61" break="no"/>nent deponaris. &amp; discipuli per 
+          ignoranti<lb ed="#C" n="62" break="no"/>am pereant. Ex qua manifestum est papam 
+          eti<lb ed="#C" n="63" break="no"/>am propter negligentiam deponi posse. No 
+          <lb ed="#C" n="64"/>lo tamen asserere clementem ita ad iacobum 
+          <lb ed="#C" n="65"/>scripsisse cum reperiatur Iacobum illum ante 
+          <lb ed="#C" n="66"/>petrum octo annis decessisse martvrio: sed 
+          <lb ed="#C" n="67"/>ecclesia non spernit illam epistolam quod 
+          <lb ed="#C" n="68"/>sufficit.
+        </p>
+        <p xml:id="ja2dae-q06111-d1e388">
+          ¶ Secundo arguitur sic vibrando 
+          <lb ed="#C" n="69"/>argumentum in quo aduersarii se fundant 
+          <lb ed="#C" n="70"/>in ipsos / si ecclesia non possit auferre papram 
+          <lb ed="#C" n="71"/>regentem eam in destructione eius &amp; cater 
+          <lb ed="#C" n="72"/>uatim animas ducentem ad inferos suo in 
+          <lb ed="#C" n="73"/>stincttu &amp; suo exemplo. sequitur policiam 
+          <lb ed="#C" n="74"/>pure naturalem &amp; ciuilem esse melius 
+          in<lb ed="#C" n="75" break="no"/>stitutam quam sit ecclcsiastica policia. Non enim 
+          <lb ed="#C" n="76"/>bene esset instituta policia pure ciuilis &amp; 
+          na<lb ed="#C" n="77" break="no"/>turalis si eius regem perturbantem causa 
+          de<lb ed="#C" n="78" break="no"/>sfituer: non posset. immo potestatem eum 
+          <lb ed="#C" n="79"/>destituendi &amp; occidendi tanquam membrum 
+          cor<lb ed="#C" n="80" break="no"/>ruptiuum totius corporis communitas a 
+          se<lb ed="#C" n="81" break="no"/>abdicare non potest: immo opposito dato 
+          <lb ed="#C" n="82"/>videretur policia esse serua despotice. Cum 
+          <lb ed="#C" n="83"/>ergo christus instituerit ecclesiasticam 
+          politi<lb ed="#C" n="84" break="no"/>am ad finem supernaturalem perfectiorem 
+          <lb ed="#C" n="85"/>in suo genere quam sit politia pure naturalis cum 
+          <lb ed="#C" n="86"/>posteriora generatione sint priora 
+          perfec<lb ed="#C" n="87" break="no"/>tione: sequitur quod policie ecclesiastice 
+          reliqua<lb ed="#C" n="88" break="no"/>rit potestatem suum principem &amp; regem 
+          ec<lb ed="#C" n="89" break="no"/>clesiasticum si non in edificationem sed 
+          de<lb ed="#C" n="90" break="no"/>structionem regat destituendi: immo alias 
+          <lb ed="#C" n="91"/>non solum peius instituisset eam quam 
+          po<lb ed="#C" n="92" break="no"/>liciam pure ciuilem: sed a communitate ali¬ 
+          <pb ed="#P" n="764"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>quid auferret quod ex iure naturali sibi 
+          compre<lb ed="#C" n="2" break="no"/>tere dignoscitur / necnon commuintatem 
+          chri<lb ed="#C" n="3" break="no"/>stianam liberam non effecisset immo 
+          poti<lb ed="#C" n="4" break="no"/>us seruam strictissima etiam seruitute. &amp; hanc 
+          <lb ed="#C" n="5"/>rationem ponderet &amp; non eam que 
+          leuissi<lb ed="#C" n="6" break="no"/>ma est quam magni existimat potederis. &amp; dice 
+          <lb ed="#C" n="7"/>re quod in simili casu non reliquaerit deus 
+          remedi<lb ed="#C" n="8" break="no"/>um communitati nisi orationes cum aliud 
+          <lb ed="#C" n="9"/>remedium oportunum &amp; oportunius 
+          relin<lb ed="#C" n="10" break="no"/>quere potuisset nihil aliud est nisi dicere 
+          po<lb ed="#C" n="11" break="no"/>liciam ecclesiasticam non bene institutam 
+          <lb ed="#C" n="12"/>&amp; effectam seruam. Amplius notum est 
+          seclu<lb ed="#C" n="13" break="no"/>sa heresi summum pontificem esse 
+          reipubli<lb ed="#C" n="14" break="no"/>ce ita pernitiosum quod a republica veniret 
+          au<lb ed="#C" n="15" break="no"/>ferendus per mortem corporalem ex illa 
+          po<lb ed="#C" n="16" break="no"/>testate ei naturaliter indicta. Si non possit 
+          er<lb ed="#C" n="17" break="no"/>go tunc destitui &amp; post destitutionem si 
+          per<lb ed="#C" n="18" break="no"/>seueret per mortem corporalem auferri non 
+          <lb ed="#C" n="19"/>ne necessario concedendum erit Christum 
+          <lb ed="#C" n="20"/>in instituendo ecclesiasticam politiam eam 
+          <lb ed="#C" n="21"/>priuasse aliqua potestate sibi naturaliter in 
+          <lb ed="#C" n="22"/>dicta ad eius pacificam conuersationem. Am 
+          <lb ed="#C" n="23"/>plius cum duo sunt contendentes de 
+          papa<lb ed="#C" n="24" break="no"/>tu quemlibet eorum potest vniuersalis 
+          sy<lb ed="#C" n="25" break="no"/>nodus pretensa potestate priuare propter 
+          <lb ed="#C" n="26"/>vnionem &amp; pacem ecclesie quamuis in aliquo 
+          <lb ed="#C" n="27"/>eorum sit vera papalis potestas. ergo a 
+          for<lb ed="#C" n="28" break="no"/>tiori pro crimine perturbatiuo totius 
+          eccle<lb ed="#C" n="29" break="no"/>sie. &amp; antecedens patet manifeste ex 
+          capitu<lb ed="#C" n="30" break="no"/>lo si duo: septuagesima nona distinct. 
+          Vbi<lb ed="#C" n="31" break="no"/>dicitur si duo contra fas fuerint electi 
+          nul<lb ed="#C" n="32" break="no"/>lus eorum debet recipi: sed ille quem 
+          vniuer<lb ed="#C" n="33" break="no"/>salis consensus elegerit. &amp; istius sententie est 
+          <lb ed="#C" n="34"/>glo. in capi. si papa vbi dicit / certe credo quod 
+          <lb ed="#C" n="35"/>si notorium est crimen eius quodcumque &amp; in 
+          <lb ed="#C" n="36"/>de scandalisatur ecclesia &amp; incorrigibilis sit 
+          <lb ed="#C" n="37"/>quod inde possit accusari. nam contumatia 
+          ali<lb ed="#C" n="38" break="no"/>quando dicitur heresis. vt. lxi. dist. ca. si quo 
+          <lb ed="#C" n="39"/>presbyteri. &amp; contumas dicitur infidelis. 
+          <lb ed="#C" n="40"/>vt. xxx viii. distin. ca. nullus. Amplius si ele 
+          <lb ed="#C" n="41"/>ctus in summum non constitutus in sacris 
+          <lb ed="#C" n="42"/>accipiat vxorem quis audebit dicere totum 
+          <lb ed="#C" n="43"/>ecclesiasticum ita decolorari absque possibili 
+          <lb ed="#C" n="44"/>remedio: Amplius sin rex aliquis in longin 
+          <lb ed="#C" n="45"/>quam decedens religionem relinquens 
+          ali<lb ed="#C" n="46" break="no"/>quem vicarium generalem / &amp; interea regat 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tyrannice: vicarius ille vtnotum est a 
+          com<lb ed="#C" n="48" break="no"/>munitate poterit deponi / ergo eodem mono 
+          <lb ed="#C" n="49"/>cum Christus discedens a communitate 
+          chri<lb ed="#C" n="50" break="no"/>stiana qui est verus rex noster reliquerit 
+          vi<lb ed="#C" n="51" break="no"/>carium ministrum generalem a 
+          communi<lb ed="#C" n="52" break="no"/>tate auferri poterit siprannice regat. 
+          Am<lb ed="#C" n="53" break="no"/>plius cum ex predictis notum sit ecclesiam 
+          <lb ed="#C" n="54"/>seu concilium eam representans esse in 
+          casu<lb ed="#C" n="55" break="no"/>heresis ordinarium iudicem pape &amp; 
+          habe<lb ed="#C" n="56" break="no"/>re potestatem auctoritatiuam super ipsum 
+          <lb ed="#C" n="57"/>quo ad destitutionem: &amp; non legitur a 
+          chri<lb ed="#C" n="58" break="no"/>sto esse ecclesie collata talis auctoritatina 
+          po<lb ed="#C" n="59" break="no"/>testas in eo solo casu immo non legitur quod 
+          <lb ed="#C" n="60"/>ecclesie fuerit collata aliqua talis nisi 
+          Mat<lb ed="#C" n="61" break="no"/>thei. xviii. vbi in omni casu peccati notorii 
+          <lb ed="#C" n="62"/>cui iuencta est contumatia coll ata esse videtur: 
+          <lb ed="#C" n="63"/>&amp; hec fuit primitiue ecclesie sententia 
+          sanc<lb ed="#C" n="64" break="no"/>torum doctorum Iheron vmi Ambrosii &amp; 
+          <lb ed="#C" n="65"/>Augustini. sed superuenientibus casibus in 
+          <lb ed="#C" n="66"/>summis potestificibus in quibus deponi 
+          pos<lb ed="#C" n="67" break="no"/>sent non defuerunt adulatores eis suggeren 
+          <lb ed="#C" n="68"/>tes quod non possent iudicari asserentes eos non 
+          <lb ed="#C" n="69"/>ministros ecclesie / sed dominos &amp; mirum est 
+          <lb ed="#C" n="70"/>cum singuli doct. dicant quencumque prelatum 
+          <lb ed="#C" n="71"/>in administratione sacramentorum esse 
+          so<lb ed="#C" n="72" break="no"/>lum ministrum ecclesie hinc in eo requiritur 
+          <lb ed="#C" n="73"/>intentio faciendi quod ecclesia intendit de 
+          ne<lb ed="#C" n="74" break="no"/>cessitate &amp; non alia. &amp; nolint isti hoc 
+          fateri<lb ed="#C" n="75" break="no"/>in exercitio iurisditionis. Et si non legatur 
+          <lb ed="#C" n="76"/>Christum dixisse auferendum esse caput: sed 
+          <lb ed="#C" n="77"/>bene oculum manus aut pedes. Verum est quod 
+          <lb ed="#C" n="78"/>nunquam auferendum est totaliter caput sic quod 
+          <lb ed="#C" n="79"/>nunquam amplius sit futurum aliquod caput: 
+          <lb ed="#C" n="80"/>sed bene auferendum est istud sine quo in 
+          cor<lb ed="#C" n="81" break="no"/>pore remanet vita: immo quod corpori 
+          infirmi<lb ed="#C" n="82" break="no"/>tatem affert quantum est ex se. Ad hec autest 
+          <lb ed="#C" n="83"/>probanda innumere &amp; rationes &amp; auctori 
+          <lb ed="#C" n="84"/>tates adduci possent.
+        </p>
+        <p xml:id="ja2dae-q06111-d1e632">
+          ¶ Sequitur primo quod 
+          <lb ed="#C" n="85"/>potestas in summo pontifice a concilio 
+          po<lb ed="#C" n="86" break="no"/>test quibusdam certis legibus limitari &amp; quam 
+          <lb ed="#C" n="87"/>tum ad vsum arctari. Si enim caput in 
+          cor<lb ed="#C" n="88" break="no"/>pore humano efficiatur languidum seu in 
+          <lb ed="#C" n="89"/>firmum licitum erit ceteris membris 
+          mem<lb ed="#C" n="90" break="no"/>brum illud ligare &amp; cauteri: are necnon vnan 
+          <lb ed="#C" n="91"/>partem capitis abscindere pro sanitate 
+          toti<lb ed="#C" n="92" break="no"/>us corporis.
+        </p>
+        <p xml:id="ja2dae-q06111-d1e652">
+          ¶ Secundo sequitur correlarie 
+          <pb ed="#P" n="765"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>quod concilium generale summum potificem 
+          <lb ed="#C" n="2"/>exigente vtilitate ecclesie absque culpa ipsius 
+          <lb ed="#C" n="3"/>summi pontificis destituere potest sicut 
+          ten<lb ed="#C" n="4" break="no"/>pore scism atis de vero summo pontifice. 
+          Si<lb ed="#C" n="5" break="no"/>militer si incarceratus foret apud infideles: 
+          <lb ed="#C" n="6"/>&amp; de eius liberatione nulla foret spes post 
+          <lb ed="#C" n="7"/>adhibitum laborem ad redimendum. &amp; hoc 
+          <lb ed="#C" n="8"/>ex precedentibus est ita notum quod aliis 
+          rati<lb ed="#C" n="9" break="no"/>onibus non curo munire nec aliquid 
+          appa<lb ed="#C" n="10" break="no"/>rentie habet in oppositum argumentum 
+          de<lb ed="#C" n="11" break="no"/>petro cum esset in vinculis cum pauco 
+          tem<lb ed="#C" n="12" break="no"/>pore fuerit &amp; de eius liberatione apud fide 
+          <lb ed="#C" n="13"/>les extiterit spes. Si enim in tali casu non 
+          pos<lb ed="#C" n="14" break="no"/>set ecclesia summum pontificem sibi 
+          con<lb ed="#C" n="15" break="no"/>stituere: ita nec posset aliquem qui 
+          summi<lb ed="#C" n="16" break="no"/>pontificis gereret vices. &amp; cum possint 
+          oc<lb ed="#C" n="17" break="no"/>currere multa que per summum 
+          pontificen<lb ed="#C" n="18" break="no"/>ex pediri debent vt confirmationes 
+          archie<lb ed="#C" n="19" break="no"/>piscoporum &amp; prelatorum ei immediate sub 
+          <lb ed="#C" n="20"/>iectorum nullo modo illa expediri possent. 
+        </p>
+        <p xml:id="ja2dae-q06111-d1e702">
+          <lb ed="#C" n="21"/>¶ Sequitur tertio quod potestas vniuersalis 
+          ec<lb ed="#C" n="22" break="no"/>clesie seu concili i vniuersalis supra papam 
+          <lb ed="#C" n="23"/>simpliciter &amp; absolute non est chimera: vt 
+          <lb ed="#C" n="24"/>dicit prefatus doct. in ecclesiam sanctam 
+          blas<lb ed="#C" n="25" break="no"/>phemans.
+        </p>
+        <p xml:id="ja2dae-q06111-d1e715">
+          ¶ Sequitur quarto quod Christus 
+          <lb ed="#C" n="26"/>non instituit summum pontificem eius 
+          ge<lb ed="#C" n="27" break="no"/>neralem vicarium in omnimoda potestate 
+          <lb ed="#C" n="28"/>quam habebat secundum humanitatem. nam 
+          <lb ed="#C" n="29"/>habebat potestatem instituendi sacramenta 
+          <lb ed="#C" n="30"/>similiter instituendi sun mum pontificem: 
+          <lb ed="#C" n="31"/>similiter faciendi articulum nouum super in 
+          <lb ed="#C" n="32"/>fideles super totam ecclesiam 
+          cathegoreu<lb ed="#C" n="33" break="no"/>matice. &amp; nullam istarum habet summus 
+          pote<lb ed="#C" n="34" break="no"/>tifex.
+        </p>
+        <p xml:id="ja2dae-q06111-d1e737">
+          ¶ Sequitur quinto summum 
+          pontifi<lb ed="#C" n="35" break="no"/>cem esse vicarium ecclesie vniuersalis &amp; 
+          mi<lb ed="#C" n="36" break="no"/>nistrum: quamuis dicatur etiam vicarius &amp; 
+          mi<lb ed="#C" n="37" break="no"/>nister dei: quemadmodum princeps lavcus 
+          <lb ed="#C" n="38"/>est minister communitatis qui tamen ab 
+          a<lb ed="#C" n="39" break="no"/>postolo Paulo dicitur minister dei: sed 
+          spe<lb ed="#C" n="40" break="no"/>cialiussummus potestifex dicitur minster dei 
+          <lb ed="#C" n="41"/>&amp; vicarius: inquantum ministrat in ea potesta 
+          <lb ed="#C" n="42"/>te que non est in communitate naturalis: sed 
+          <lb ed="#C" n="43"/>positiua precise &amp; ex sola institutione dei. 
+          <lb ed="#C" n="44"/>illa tamen potestas est communitati 
+          colla<lb ed="#C" n="45" break="no"/>ta.
+        </p>
+        <p xml:id="ja2dae-q06111-d1e763">
+          ¶ Sequitur vltimo. Conformiter ad 
+          lo<lb ed="#C" n="46" break="no"/>hannem patriarcham anthiochenum. simi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>liter Nico. de cosa / in suis tracta. de ista 
+          ma<lb ed="#C" n="48" break="no"/>teria quod concilium generale in singulis &amp; 
+          omni<lb ed="#C" n="49" break="no"/>bus est supra summum pontificem: &amp; hec 
+          <lb ed="#C" n="50"/>breuiter: &amp; sub compendio quodam de ista 
+          <lb ed="#C" n="51"/>comparatione posui intendens amplissimum 
+          <lb ed="#C" n="52"/>facere tractatum de omni potestate ecclesia 
+          <lb ed="#C" n="53"/>stica &amp; layca / &amp; de singulis earum actibus: 
+          <lb ed="#C" n="54"/>vtrum autet summus pontifex possit excom 
+          <lb ed="#C" n="55"/>municari &amp; suspendi manens summus 
+          potes<lb ed="#C" n="56" break="no"/>tifex ita quod si tentet facere nichil facit etiam 
+          qn<lb ed="#C" n="57" break="no"/>tum ad absolutionem sacramentalem. vide 
+          <lb ed="#C" n="58"/>atur Nico. de cosa secunda parte sui libri. ca. 
+          <lb ed="#C" n="59"/>xviii. Et ad o mnia capitula que 
+          videnturas<lb ed="#C" n="60" break="no"/>serere summum pontificem non posse 
+          iudi<lb ed="#C" n="61" break="no"/>cari nisi sit a fide deuius. vt capi. si papa. xl. 
+          <lb ed="#C" n="62"/>distin. &amp; ca. oues. eit quod vii. dicitur: quod perti 
+          <lb ed="#C" n="63"/>nax praesumitur a fide deuiare &amp; includitur in 
+          <lb ed="#C" n="64"/>heresi pertinatia. vel dicatur secundo / quod vt patet 
+          <lb ed="#C" n="65"/>ex capi. si papa. in illis capitulis dicitur 
+          nul<lb ed="#C" n="66" break="no"/>lum posse papam iudicare: &amp; non dicitur 
+          de<lb ed="#C" n="67" break="no"/>collectione. Dicitur tertio quod contra paperan 
+          <lb ed="#C" n="68"/>non est regulariter congregandum 
+          concili<lb ed="#C" n="69" break="no"/>um nisi in casu heresis aut grauis peccati 
+          to<lb ed="#C" n="70" break="no"/>tam ecclesiam scandalisantis: &amp; id quod habetur 
+          <lb ed="#C" n="71"/>xvii. distins. simmachus: vbi dicitur 
+          simma<lb ed="#C" n="72" break="no"/>chus papa sedis apostolice presul ab 
+          huius<lb ed="#C" n="73" break="no"/>modi oppositionibus impetitus quantum ad 
+          <lb ed="#C" n="74"/>homines respicit sit immunis &amp; liber: cuius 
+          <lb ed="#C" n="75"/>causam totam dei iudicio reseruamus. 
+          Dici<lb ed="#C" n="76" break="no"/>tur quod accusatores eius non potuerunt 
+          inpo<lb ed="#C" n="77" break="no"/>sita crimina probare &amp; sic tanquam eis secreta 
+          re<lb ed="#C" n="78" break="no"/>liquerunt sancti patres in synodo dei iudicio 
+          <lb ed="#C" n="79"/>auctoritatiue accusatores condemnantes. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

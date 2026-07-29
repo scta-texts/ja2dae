@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 5</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 5</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="742"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja2dae-q01709"><!-- dae-c5 -->
+        <head xml:id="ja2dae-q01709-Hd1e101">Caput 5</head>
+        <head xml:id="ja2dae-q01709-Hd1e103" type="question-title"/>
+        <p xml:id="ja2dae-q01709-d1e105">
+          ¶ Quintum capitulum de his qui 
+          <lb ed="#C" n="4"/>nimis restringunt istam potestatem.
+        </p>
+        <p xml:id="ja2dae-q01709-d1e110">
+          <lb ed="#C" n="5"/>B ALlo ViE Vs 
+          Ml<lb ed="#C" n="6" break="no"/>rumimmodum 
+          restringi<lb ed="#C" n="7" break="no"/>tur hec potestas. Dicunt 
+          <lb ed="#C" n="8"/>enim aliqui eam solum 
+          ex<lb ed="#C" n="9" break="no"/>tendi ex institutione 
+          Chri<lb ed="#C" n="10" break="no"/>sti ad punienda peccata 
+          <lb ed="#C" n="11"/>in rebus pure 
+          spirituali<lb ed="#C" n="12" break="no"/>bus: puta que propria sunt legi euangelice 
+          <lb ed="#C" n="13"/>vt sunt peccata commissa contra articulos &amp; 
+          sa<lb ed="#C" n="14" break="no"/>cramenta / &amp; non ad peccata que sunt 
+          contra<lb ed="#C" n="15" break="no"/>legem nature saltem nisi casualiter. &amp; huius 
+          <lb ed="#C" n="16"/>sententie videtur esse Quillermus OLam 
+          <lb ed="#C" n="17"/>circa finem sui dialogi: etiam in prima 
+          par<lb ed="#C" n="18" break="no"/>te eiusdem libri libro sexto capitulo 
+          octa<lb ed="#C" n="19" break="no"/>uo. vbi dicit. Spiritualia sunt illa quam religio 
+          <lb ed="#C" n="20"/>ni Christiane sunt propria que in nulla alia 
+          <lb ed="#C" n="21"/>secta sunt reperta: nec ad legem nature 
+          spe<lb ed="#C" n="22" break="no"/>ctantia / sicut que pertinent ad sacramenta 
+          ec<lb ed="#C" n="23" break="no"/>clesiastica dispensanda &amp; ad causas fidei 
+          ter<lb ed="#C" n="24" break="no"/>minandas. Eiusdem sententie est <name xml:id="ja2dae-q01709-Nd1e155">Ioannes 
+          <lb ed="#C" n="25"/>de iarsono</name> lectione quarta de vita 
+          spiritua<lb ed="#C" n="26" break="no"/>li anime: vbi dicit quod terris subiectis immedia 
+          <lb ed="#C" n="27"/>te summo pontifici quantum ad temporalita 
+          <lb ed="#C" n="28"/>tem pro peccatis commissis contra legem 
+          na<lb ed="#C" n="29" break="no"/>ture non sunt homines feriendi pena eccle 
+          <lb ed="#C" n="30"/>siastica: sed laica. Videtur mihi tamen saluo 
+          <lb ed="#C" n="31"/>meliori iudicio hanc potestatem ad quecumque 
+          <lb ed="#C" n="32"/>mortalia notoria iuncta contumacia extendi. 
+          <lb ed="#C" n="33"/>Probatur primo ex cap. Nouit de iudiciis: 
+          <lb ed="#C" n="34"/>vbi dicit Innocentius tertius scribens prela 
+          <lb ed="#C" n="35"/>tis per Pranciam constitutis. Non enim in 
+          <lb ed="#C" n="36"/>tendimus iudicare de feudo cuius ad ipsum 
+          <lb ed="#C" n="37"/>scilicet regem spectat iudicium: sed decerne 
+          <lb ed="#C" n="38"/>re de peccato cuius ad nos pertinet sine 
+          du<lb ed="#C" n="39" break="no"/>bitatione censura quam in quemlibet 
+          exerce<lb ed="#C" n="40" break="no"/>re possumus &amp; debemus. Et notum est quod 
+          <lb ed="#C" n="41"/>ibi loquitur de peccato commisso ex 
+          deten<lb ed="#C" n="42" break="no"/>tione rei aliene. Secundo probatur ex aucto 
+          <lb ed="#C" n="43"/>ritate Christi Mathei decimooctauo. 
+          vbi<lb ed="#C" n="44" break="no"/>sicut infra probabitur fuit instituta hec 
+          po<lb ed="#C" n="45" break="no"/>testas ecclesiastica / si peccauerit in te fratec 
+          <lb ed="#C" n="46"/>tuus corripe eum inter te &amp; ipsum solum: si¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>te audierit lucratus es fratrem tuum. &amp;c. 
+          In<lb ed="#C" n="48" break="no"/>qua auctoritate nulla fit distinctio huius 
+          <lb ed="#C" n="49"/>vel illius peccati: sed indifferenter de 
+          omni<lb ed="#C" n="50" break="no"/>mortali loquitur. &amp; quod solum de mortali 
+          <lb ed="#C" n="51"/>loquatur satis notum est per hoc quod 
+          subdi<lb ed="#C" n="52" break="no"/>tur / si te audierit lucratus es animam eius / 
+          <lb ed="#C" n="53"/>per veniale enim nullus est perditus. ergo 
+          <lb ed="#C" n="54"/>pro omni mortali si ad fraternam correctio 
+          <lb ed="#C" n="55"/>nem non emendetur: est denunciandus 
+          ec<lb ed="#C" n="56" break="no"/>clesie: &amp; si ecclesiam non audierit 
+          excommu<lb ed="#C" n="57" break="no"/>nicandus. &amp; per consequens ista potestas 
+          <lb ed="#C" n="58"/>ex ordinatione Christi ad quecunque 
+          pecca<lb ed="#C" n="59" break="no"/>ta mortalia saltem notoria extenditur / &amp; 
+          <lb ed="#C" n="60"/>meo iudicio multum ponderanda est illa 
+          au<lb ed="#C" n="61" break="no"/>ctoritas.
+        </p>
+        <p xml:id="ja2dae-q01709-d1e241">
+          ¶ Tertio arguitur / quia Paulus 
+          <lb ed="#C" n="62"/>excommunicauit fornicarium publicum. 
+          <lb ed="#C" n="63"/>prime ad corinthios quinto. &amp; in eodem 
+          ca<lb ed="#C" n="64" break="no"/>pitulo dicit si quis nominetur inter vos 
+          for<lb ed="#C" n="65" break="no"/>nicator / aut auarus / aut idolis seruiens / aut 
+          <lb ed="#C" n="66"/>maledicus / aut ebriosus / aut rapax / cum 
+          <lb ed="#C" n="67"/>huiusmodi: nec cibum sumere.
+        </p>
+        <p xml:id="ja2dae-q01709-d1e258">
+          ¶ Quarto 
+          <lb ed="#C" n="68"/>arguitur ex ratione quam sumit Durandus 
+          <lb ed="#C" n="69"/>ad hoc probandum. &amp; etiam ea vtitur 
+          san<lb ed="#C" n="70" break="no"/>ctus Thomas in libro de regimine 
+          princi<lb ed="#C" n="71" break="no"/>pum. Cuius est considerare finem eius: est 
+          <lb ed="#C" n="72"/>iudicare de his que debent ordinari ad 
+          fi<lb ed="#C" n="73" break="no"/>nem / quia ratio eorum que ordinantur ad 
+          <lb ed="#C" n="74"/>finem sumitur ex fine. debet enim intendens 
+          <lb ed="#C" n="75"/>aliquem bonum finem eligere ea que sunt 
+          <lb ed="#C" n="76"/>congrua fini / &amp; tollere ea que finem 
+          impe<lb ed="#C" n="77" break="no"/>diunt: verbi gratia medicus considerat 
+          sa<lb ed="#C" n="78" break="no"/>nitatem corporis / &amp; suum est considerare 
+          <lb ed="#C" n="79"/>de his que conseruant sanitatem / &amp; de his 
+          <lb ed="#C" n="80"/>que impediunt: sed omnes actiones 
+          huma<lb ed="#C" n="81" break="no"/>ne debent ordinari ad consequendam vitam 
+          <lb ed="#C" n="82"/>eternam. cuius ergo vel quorum est conside 
+          <lb ed="#C" n="83"/>rare de salute anime &amp; de spiritualibus 
+          eo<lb ed="#C" n="84" break="no"/>rum est iudicare de quibuscumque actionibus 
+          <lb ed="#C" n="85"/>per quas deuiant aut deuiare possunt a 
+          sa<lb ed="#C" n="86" break="no"/>lute sua circa quamcunque materiam. &amp; 
+          isti<lb ed="#C" n="87" break="no"/>us sententie est Carlerius in tractatu quem 
+          <lb ed="#C" n="88"/>compilauit contra quosdam errantes in 
+          ma<lb ed="#C" n="89" break="no"/>teria clauium vltimo correlario: vbi dicit 
+          <lb ed="#C" n="90"/>quod extenditur clauis ecclesiastica ad 
+          cogen<lb ed="#C" n="91" break="no"/>dum pure laicum ad soluendum debitum vel 
+          ceden<lb ed="#C" n="92" break="no"/>dum bonis.
+        </p>
+        <p xml:id="ja2dae-q01709-d1e315">
+          ¶ Sequitur correlarie ex dictis quod ex¬ 
+          <pb ed="#P" n="743"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tenditur hec potestas ad cognoscendum eum 
+          <lb ed="#C" n="2"/>qui vendidit vltra iustum precium quamuis non 
+          <lb ed="#C" n="3"/>vltra dimidium iusti precii vt restituat. Quis 
+          <lb ed="#C" n="4"/>dubitat talem venditorem esse obligatum 
+          <lb ed="#C" n="5"/>ad restituendum: &amp; sic non restituendo 
+          pec<lb ed="#C" n="6" break="no"/>cat in fratrem. &amp; per consequens cum eo 
+          pro<lb ed="#C" n="7" break="no"/>cedendum est secundum preceptum 
+          euan<lb ed="#C" n="8" break="no"/>gelicum: si peccauerit in te frater tuus 
+          preal<lb ed="#C" n="9" break="no"/>legatum.
+        </p>
+        <p xml:id="ja2dae-q01709-d1e341">
+          ¶ Istud correlarium est de mente 
+          <lb ed="#C" n="10"/>Panormitani in capitulo. in ciuitate de 
+          vsu<lb ed="#C" n="11" break="no"/>ris vbi dicit. Potest compelli clericus ad 
+          re<lb ed="#C" n="12" break="no"/>stituendum id quod habet vltra iustum 
+          pre<lb ed="#C" n="13" break="no"/>cium in foro contentioso. &amp; statim subdit 
+          <lb ed="#C" n="14"/>idem puto de laicis saltem in foro 
+          ecclesiasti<lb ed="#C" n="15" break="no"/>co. &amp; ibi loquitur de eo qui habet vltra 
+          iu<lb ed="#C" n="16" break="no"/>stum precium sed citra dimidium iusti 
+          pre<lb ed="#C" n="17" break="no"/>cii: vt satis patet legendo. Et si contra ista 
+          <lb ed="#C" n="18"/>dicat aliquis: sequeretur quenlibet peccare qui 
+          <lb ed="#C" n="19"/>conueniret proximum coram iudice laico 
+          <lb ed="#C" n="20"/>de actione in qua consistit peccatum morta 
+          <lb ed="#C" n="21"/>le. Consequentia tenet / quia quilibet talis 
+          <lb ed="#C" n="22"/>contrauenit huic precepto: si peccauerit in 
+          <lb ed="#C" n="23"/>te frater tuus.
+        </p>
+        <p xml:id="ja2dae-q01709-d1e374">
+          ¶ Secundo sic / correlarium illa 
+          <lb ed="#C" n="24"/>tum in fine est contra capitulum. Cum dile 
+          <lb ed="#C" n="25"/>cti de emptione &amp; venditione in quo vide 
+          <lb ed="#C" n="26"/>tur dici emptionem minus iusto precio 
+          te<lb ed="#C" n="27" break="no"/>nere dummodo non sit minor dimidio 
+          iusti<lb ed="#C" n="28" break="no"/>precii. Ad primum negatur sequela. dico 
+          <lb ed="#C" n="29"/>enim quamlibet partem illius precepti si 
+          pec<lb ed="#C" n="30" break="no"/>cauerit in te frater tuus (Continet enim tria 
+          <lb ed="#C" n="31"/>partialia precepta )/ ese precepti affirmatiui: 
+          <lb ed="#C" n="32"/>&amp; obligat solum pro tempore pro quo non 
+          <lb ed="#C" n="33"/>potest aliter retrahi frater a peccato: &amp; sic 
+          si<lb ed="#C" n="34" break="no"/>possit retrahere per conuentionem 
+          coram<lb ed="#C" n="35" break="no"/>iudice laico pure laicum non obligatur 
+          pro<lb ed="#C" n="36" break="no"/>tunc ecclesie denunciare. Propterea ecclesia 
+          <lb ed="#C" n="37"/>sticus non debet attentare vsum huius 
+          po<lb ed="#C" n="38" break="no"/>testatis in pure laicum pro peccato ciuili quam 
+          <lb ed="#C" n="39"/>do iudex laicus est paratus exercere suam 
+          po<lb ed="#C" n="40" break="no"/>testatem in illum ne videatur hec potestas 
+          <lb ed="#C" n="41"/>introducta esse in grauamen principum 
+          lai<lb ed="#C" n="42" break="no"/>corum. Sed quando deest laicus iudex aut 
+          si<lb ed="#C" n="43" break="no"/>non desit non potest / aut si possit non vult 
+          <lb ed="#C" n="44"/>ex precepto Christi ad potestatem 
+          ecclesia<lb ed="#C" n="45" break="no"/>sticam recurrendum est. Ad secundum 
+          dici<lb ed="#C" n="46" break="no"/>tur quod in illo capitulonon dicitur emptionem 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>citra iustum precium: sed supra dimidium 
+          <lb ed="#C" n="48"/>iusti precii esse validam: &amp; non esse 
+          cogen<lb ed="#C" n="49" break="no"/>dum emptorem ad supplendum iustum 
+          pre<lb ed="#C" n="50" break="no"/>cium sed solum dicitur emptionem citra 
+          di<lb ed="#C" n="51" break="no"/>midium iusti precii esse rescindendam aut 
+          em<lb ed="#C" n="52" break="no"/>ptorem cogendum esse ad supplendum 
+          iu<lb ed="#C" n="53" break="no"/>stum precium: ex quo non sequitur quod sisit 
+          <lb ed="#C" n="54"/>supra dimidium iusti precii non sit 
+          cogen<lb ed="#C" n="55" break="no"/>dus. Notandum est tamen quod hac potestate 
+          <lb ed="#C" n="56"/>non est vtendum in aliquam personam 
+          ni<lb ed="#C" n="57" break="no"/>si tribus istis concurrentibus quemadmodum 
+          <lb ed="#C" n="58"/>optime deducit Carlerius in tractatu de 
+          pu<lb ed="#C" n="59" break="no"/>nitione criminum publicorum 
+          ecclesiasti<lb ed="#C" n="60" break="no"/>corum contra boemos. Primum est 
+          iurisdi<lb ed="#C" n="61" break="no"/>tio. Secundum est conuictio. Tertium pax 
+          sal<lb ed="#C" n="62" break="no"/>ua. &amp; istud tertium satis patet ex parabola 
+          <lb ed="#C" n="63"/>saluatoris Mathei decimotertio de xixania 
+          <lb ed="#C" n="64"/>&amp; frumento. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

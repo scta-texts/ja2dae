@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 9</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 9</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="754"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja2dae-q04402"><!-- dae-c9 -->
+        <head xml:id="ja2dae-q04402-Hd1e101">Caput 9</head>
+        <head xml:id="ja2dae-q04402-Hd1e103" type="question-title"/>
+        <p xml:id="ja2dae-q04402-d1e105">
+          <lb ed="#C" n="46"/>¶ Nonum capitulum in quo inquiritur: 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>quo aut quibus sit primaria potestas electi 
+          <lb ed="#C" n="48"/>ua summi pontificis.
+        </p>
+        <p xml:id="ja2dae-q04402-d1e116">
+          <lb ed="#C" n="49"/>VIso de superioritate 
+          eccle<lb ed="#C" n="50" break="no"/>sie seu concilii eam 
+          repre<lb ed="#C" n="51" break="no"/>sentantis in ordine ad 
+          pa<lb ed="#C" n="52" break="no"/>pam: nunc descendendum 
+          <lb ed="#C" n="53"/>est ad speciales actus 
+          illi<lb ed="#C" n="54" break="no"/>us potestatis. Et primo in 
+          <lb ed="#C" n="55"/>quiritur in quo sit prima 
+          <lb ed="#C" n="56"/>ria potestas electiua pape: &amp; ad istud dicit 
+          <lb ed="#C" n="57"/>predictus frater Thomas de vio. ca. xiii. &amp; 
+          <lb ed="#C" n="58"/>ca. vi. quod est in summo potetifice. Pro 
+          cu<lb ed="#C" n="59" break="no"/>ius impugna tione supponimus quod hic non 
+          <lb ed="#C" n="60"/>inquirimus de primaria potestate electiua 
+          <lb ed="#C" n="61"/>simpliciter seu constitutiua pape 
+          seuappli<lb ed="#C" n="62" break="no"/>catiua ecclesiastice potestatis ad singularem 
+          <lb ed="#C" n="63"/>personam cum notum sit illam esse in solo 
+          <lb ed="#C" n="64"/>deo: sed loquimur de primaria potestate 
+          ap<lb ed="#C" n="65" break="no"/>plicatiua sub deo: immo &amp; sub Christo 
+          se<lb ed="#C" n="66" break="no"/>cundum humanitatem: secundum quam etiam 
+          <lb ed="#C" n="67"/>est supra totam ecclesiam: immo &amp; supra 
+          to<lb ed="#C" n="68" break="no"/>tum orbem. Et de ista dicitur quod est in 
+          eccle<lb ed="#C" n="69" break="no"/>sia &amp; non in summo pontifice. probatur 
+          pri<lb ed="#C" n="70" break="no"/>mo. illa primaria potestas est in ecclesia / aut 
+          <lb ed="#C" n="71"/>in summo pontifice cum non dicat aliquis 
+          <lb ed="#C" n="72"/>cardinales immediate a Christo accepisse 
+          il<lb ed="#C" n="73" break="no"/>lam potestatem: sed non est in summo 
+          pon<lb ed="#C" n="74" break="no"/>tifice: ergo in ecdesia. probatur mior: quia 
+          <lb ed="#C" n="75"/>si in solo summo pontifice sit illa potestas 
+          <lb ed="#C" n="76"/>electiua successoris aut ordinandi a quibus 
+          <lb ed="#C" n="77"/>&amp; qualiter debeat eligi sequitur cum 
+          sum<lb ed="#C" n="78" break="no"/>mus pontifex sit homo peccabilis sicut 
+          ce<lb ed="#C" n="79" break="no"/>teri / &amp; prauis actionibus / &amp; negligentiis / 
+          <lb ed="#C" n="80"/>maliciis / ac nequitiis / valeat irretiri: posset 
+          <lb ed="#C" n="81"/>totam ecclesiam Christianam reliquere 
+          abs<lb ed="#C" n="82" break="no"/>que potestate eligendi summum pontificem 
+          <lb ed="#C" n="83"/>posset enim priuare cardinales illa potesta 
+          <lb ed="#C" n="84"/>te: cum ab ipso solo habeant: quo facto 
+          vel<lb ed="#C" n="85" break="no"/>negligendo / vel ex malitia differendo / vel 
+          <lb ed="#C" n="86"/>tempus sufficiens non habendo posset 
+          mo<lb ed="#C" n="87" break="no"/>ri antequam de electoribus summi potestificis 
+          ali<lb ed="#C" n="88" break="no"/>quid ordinaret. &amp; sic tota Christianitas sine 
+          <lb ed="#C" n="89"/>potestate eligendi summum pontificem 
+          re<lb ed="#C" n="90" break="no"/>maneret. Hanc rationem tangit Guillermus 
+          <lb ed="#C" n="91"/>occam tertia parte sui dialogi tractatus 
+          primi<lb ed="#C" n="92" break="no"/>libro primo.c. xvi. Et si dicatur sicut videtur 
+          <pb ed="#P" n="755"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>dicere idem frater quod in isto casu deuolueretur 
+          <lb ed="#C" n="2"/>potestas illa ad ecclesiam: tunc arguitur: numquam 
+          <lb ed="#C" n="3"/>potestas aliqua ex negligentia alicuius 
+          de<lb ed="#C" n="4" break="no"/>uoluitur in alterum: nisi simpliciter &amp; 
+          ab<lb ed="#C" n="5" break="no"/>solute sit superior. Potestas enim papalis 
+          pro<lb ed="#C" n="6" break="no"/>pter eius negligentiam non deuoluitur in 
+          <lb ed="#C" n="7"/>episcopum / sed potestas episcopi de 
+          proui<lb ed="#C" n="8" break="no"/>dendo beneficio vacanti in eius 
+          negligen<lb ed="#C" n="9" break="no"/>tia deuoluitur ad summum pontificem. Am 
+          <lb ed="#C" n="10"/>plius si in illo casu habeat ecclesia potestatem 
+          <lb ed="#C" n="11"/>illam queritur a quo habet immediate cum 
+          <lb ed="#C" n="12"/>a semetipsa habere non possit: &amp; si dicatur 
+          <lb ed="#C" n="13"/>a Christo difficile erit reperire in sacris litte 
+          <lb ed="#C" n="14"/>ris fundamentum in quo possit stabiliri quod 
+          <lb ed="#C" n="15"/>in illo casu habeat &amp; non regulariter.
+        </p>
+        <p xml:id="ja2dae-q04402-d1e251">
+          ¶ 
+          Se<lb ed="#C" n="16" break="no"/>cundo / non est verisimile quod Christus volum 
+          <lb ed="#C" n="17"/>tati vnius hominis commisisset auctoritatem 
+          <lb ed="#C" n="18"/>summi pontificis cum vnius charitas in 
+          tan<lb ed="#C" n="19" break="no"/>tum refrigescere facile possit quod sanguinem 
+          <lb ed="#C" n="20"/>&amp; carnem loco sui subrogaret: &amp; forsitam vnum 
+          <lb ed="#C" n="21"/>pseudo prophetam: &amp; sic facile vna proge 
+          <lb ed="#C" n="22"/>nies diceret. Hereditate possideamus 
+          san<lb ed="#C" n="23" break="no"/>ctuarium dei: &amp; quilibet cum videret 
+          insta<lb ed="#C" n="24" break="no"/>re finem dierum suorum aliquem ex 
+          consan<lb ed="#C" n="25" break="no"/>guineis studeret loco sui subrogare. Et hanc 
+          <lb ed="#C" n="26"/>rationem tangit Armachanus septimo libro 
+          <lb ed="#C" n="27"/>questionum armeniorum.c. xix.
+        </p>
+        <p xml:id="ja2dae-q04402-d1e281">
+          ¶ Tertio 
+          <lb ed="#C" n="28"/>si primaria potestas constitutiua pape &amp; 
+          or<lb ed="#C" n="29" break="no"/>dinatiua de electoribus esset in summo 
+          pos<lb ed="#C" n="30" break="no"/>tifice / eodem modo primaria 
+          potestasdesti<lb ed="#C" n="31" break="no"/>tutiua summi pontificis in eo casu in quo 
+          de<lb ed="#C" n="32" break="no"/>stitui posset vt est casus heresis: etiam apud 
+          <lb ed="#C" n="33"/>aduersarium esset in summo pontifice. Et sic 
+          <lb ed="#C" n="34"/>par in parem haberet imperium: &amp; summus 
+          <lb ed="#C" n="35"/>pontifex constituere posset quod a solis 
+          duo<lb ed="#C" n="36" break="no"/>bus vel tribus in casu heresis destitueretur 
+          <lb ed="#C" n="37"/>summus pontifex. &amp; consequentia probatur: 
+          <lb ed="#C" n="38"/>quia per easdem causas generari habent &amp; 
+          de<lb ed="#C" n="39" break="no"/>strui potestates iste.
+        </p>
+        <p xml:id="ja2dae-q04402-d1e310">
+          ¶ Quarto arguitur sic. 
+          <lb ed="#C" n="40"/>Si in summo pontifice sit potestas electiua 
+          <lb ed="#C" n="41"/>successoris / vel ergo est in eo potestas 
+          electi<lb ed="#C" n="42" break="no"/>ua successoris: sic quod per semetipsum possit 
+          <lb ed="#C" n="43"/>successorem eligere: vel solum quia 
+          aliqui<lb ed="#C" n="44" break="no"/>bus potest illam potestatem communicare: 
+          <lb ed="#C" n="45"/>secundum nihil habet apparentie. si dicatur 
+          pri<lb ed="#C" n="46" break="no"/>mum. ergo per hoc solum quod summus ponti¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>fex vult alterum ei succedere: &amp; ille alter vuic 
+          <lb ed="#C" n="48"/>acceptare ille alter efficitur summus 
+          ponti<lb ed="#C" n="49" break="no"/>fex. quod si concedatur sequitur istud 
+          incon<lb ed="#C" n="50" break="no"/>ueniens quod esset in potestate duorum 
+          facere<lb ed="#C" n="51" break="no"/>quod alternatis vicibus quilibet per annum 
+          <lb ed="#C" n="52"/>in ordine suo esset summus pontifex more 
+          <lb ed="#C" n="53"/>anne &amp; cayphe. Consequentia patet: quia 
+          sun<lb ed="#C" n="54" break="no"/>mus pontifex. a. pro sua voluntate potest 
+          <lb ed="#C" n="55"/>constituere. be. summum pontificem: &amp; in fine 
+          <lb ed="#C" n="56"/>anni. be. iterum poterit. a. &amp; sic consequenrer. 
+        </p>
+        <p xml:id="ja2dae-q04402-d1e352">
+          <lb ed="#C" n="57"/>¶ Quinto arguitur. Christus non contulit sum 
+          <lb ed="#C" n="58"/>mo pontifici aliquam potestatem pernicio 
+          <lb ed="#C" n="59"/>sam ecclesie: sed vt habet glosa in capitulo 
+          <lb ed="#C" n="60"/>si petrus. Hoc est perniciosum quod aliquis 
+          <lb ed="#C" n="61"/>eligeret successorem: ergo Christus non 
+          con<lb ed="#C" n="62" break="no"/>tulit summo potifici illam potestatem. Et 
+          <lb ed="#C" n="63"/>propterea dicit Guillermus OLam loco 
+          pre<lb ed="#C" n="64" break="no"/>allegato quod nulla potestas est concessa 
+          sum<lb ed="#C" n="65" break="no"/>mo potifici: que regulariter vni persone 
+          per<lb ed="#C" n="66" break="no"/>niciose committeretur: &amp; ad istam 
+          propositio<lb ed="#C" n="67" break="no"/>nem videtur fuisse vsus primitiue ecclesie. 
+          <lb ed="#C" n="68"/>nam a plebanis assumebantur curati: 
+          quin<lb ed="#C" n="69" break="no"/>quagesimaprima distin. cap. qui in aliquo. 
+          <lb ed="#C" n="70"/>&amp; a clericis &amp; plebanis episcopi: sexagesia 
+          <lb ed="#C" n="71"/>secunda distinctione ca. Nulla ratio. &amp; a 
+          car<lb ed="#C" n="72" break="no"/>dinalibus episcopis aliisque cardinalibus 
+          cle<lb ed="#C" n="73" break="no"/>ricis: &amp; toto clero populo acclamante 
+          assu<lb ed="#C" n="74" break="no"/>mebatur summus pontifex: vicesimatertia 
+          <lb ed="#C" n="75"/>distin. capi. In nomine domini. Sed 
+          contra<lb ed="#C" n="76" break="no"/>hoc arguit aduersarius: primo ex facto petri: 
+          <lb ed="#C" n="77"/>nam petrus elegit sibi successorem: ergo &amp; 
+          <lb ed="#C" n="78"/>quilibet alius summus pontifex hoc facere 
+          <lb ed="#C" n="79"/>potest. consequentia tenet: quia quilibet 
+          sun<lb ed="#C" n="80" break="no"/>mus pontifex succedit petro in eadem 
+          po<lb ed="#C" n="81" break="no"/>testate: &amp; antecedens probatur per ca. si 
+          pe<lb ed="#C" n="82" break="no"/>trus. viii. quid est vbi dicitur si petrus princeps 
+          <lb ed="#C" n="83"/>apostolorum adiutores sibi asciuit linum 
+          <lb ed="#C" n="84"/>&amp; cletum: non tamen potestatem 
+          potetificii<lb ed="#C" n="85" break="no"/>aut soluendi / aut ligandi normam eis 
+          tradi<lb ed="#C" n="86" break="no"/>dit: sed successori suo clementi qui sedem 
+          a<lb ed="#C" n="87" break="no"/>postolicam post eum tenere promeruit: 
+          ip<lb ed="#C" n="88" break="no"/>so tradente sibi.
+        </p>
+        <p xml:id="ja2dae-q04402-d1e424">
+          ¶ Secundo arguitur. ad 
+          ro<lb ed="#C" n="89" break="no"/>manum pontificem spectat ordiare actum 
+          <lb ed="#C" n="90"/>electiue potestatis determinando quando 
+          <lb ed="#C" n="91"/>&amp; qualiter debet fieri electio: &amp; determinam 
+          <lb ed="#C" n="92"/>do subiectum illius potestatis dum consti¬ 
+          <pb ed="#P" n="756"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tuit quod ad duas partes cardinalium adminus 
+          <lb ed="#C" n="2"/>spectet electio: nec potest tota ecclesia (sum 
+          <lb ed="#C" n="3"/>mo pontifice secluso) illam legem mutare. 
+          <lb ed="#C" n="4"/>Ad primum istorum dicitur primo secundum 
+          <lb ed="#C" n="5"/>armachanum loco preallegato quod petrus non 
+          <lb ed="#C" n="6"/>ordinauit Clementem / sed ordinandum 
+          no<lb ed="#C" n="7" break="no"/>minauit patefaciens fratribus quid de suo 
+          <lb ed="#C" n="8"/>successore sentiret. nam mathiam quamuis 
+          smporu<lb ed="#C" n="9" break="no"/>sancto plenus noluit sine fratrum 
+          consensu<lb ed="#C" n="10" break="no"/>loco iude subrogare. etiam credendum est 
+          <lb ed="#C" n="11"/>quod nec hoc fecerit de clemente nisi ad hoc 
+          <lb ed="#C" n="12"/>domini sensum accepisset. Propter hoc 
+          pos<lb ed="#C" n="13" break="no"/>set dici secundo quod instinctu spiritussancti hoc 
+          <lb ed="#C" n="14"/>fecit: quo etiam preuidit mortem. Aliter 
+          di<lb ed="#C" n="15" break="no"/>cit Quillermus occam quod in casu in quo non est 
+          <lb ed="#C" n="16"/>verisimile posse congregari subditos qui 
+          eli<lb ed="#C" n="17" break="no"/>gant sibi superiorem &amp; instat mors pape: 
+          <lb ed="#C" n="18"/>&amp; necessitas est quod sit aliquis cito futurus ad 
+          <lb ed="#C" n="19"/>occurrendum imminenti periculo: tunc 
+          pos<lb ed="#C" n="20" break="no"/>set summus pontifex ratione necessitatis in 
+          <lb ed="#C" n="21"/>stituere successorem / ne videatur deus non 
+          <lb ed="#C" n="22"/>sufficienter prouidisse sue ecclesie / &amp; eiusdem 
+          <lb ed="#C" n="23"/>est sententie Archidyaconus in dicto capi. 
+          <lb ed="#C" n="24"/>Et ad hoc allegat capitulum primum. xxxi 
+          <lb ed="#C" n="25"/>did i. vbi dicitur quod propter necessitatem 
+          fa<lb ed="#C" n="26" break="no"/>ctum est quod frater duceret sororem. sed 
+          cessan<lb ed="#C" n="27" break="no"/>te necessitate cessat prouisio.
+        </p>
+        <p xml:id="ja2dae-q04402-d1e498">
+          ¶ Ad secundum 
+          <lb ed="#C" n="28"/>dicitur quod papa non dedit potestatem 
+          cardi<lb ed="#C" n="29" break="no"/>nalibus eligendi successorem: sed hoc hbent 
+          <lb ed="#C" n="30"/>ab ecclesia seu a concilio eam representante 
+          <lb ed="#C" n="31"/>&amp; hoc patet in sexta synodo. in capi. In no 
+          <lb ed="#C" n="32"/>mine domini vbi Hicolaus papa decernit 
+          <lb ed="#C" n="33"/>&amp; statuit non auctoritate propria sed sancto 
+          <lb ed="#C" n="34"/>rum patrum de modo electionis summorum 
+          <lb ed="#C" n="35"/>pontificum. Ex dictis paatet quod si cardinales 
+          <lb ed="#C" n="36"/>omnes essent mortui / aut nollent eligere / aut 
+          <lb ed="#C" n="37"/>non possent ad vniuersitatem fidelium 
+          spe<lb ed="#C" n="38" break="no"/>ctaret eligere / aut electores instituere: &amp; eius 
+          <lb ed="#C" n="39"/>est solius iudicare an institutio facta per 
+          car<lb ed="#C" n="40" break="no"/>dinales sit sufficiens an non: Secundo 
+          sequi<lb ed="#C" n="41" break="no"/>tur quod vbi cardinales manifeste sibi tradita 
+          <lb ed="#C" n="42"/>potestate abuterentur hec vniuersitas eos 
+          <lb ed="#C" n="43"/>priuare posset hac potestate: necnon eam aliis 
+          <lb ed="#C" n="44"/>committere: &amp; meo iudicio opposita 
+          opi<lb ed="#C" n="45" break="no"/>nio est error periculosissimus. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

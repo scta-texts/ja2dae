@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Prologus</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Prologus</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="733"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja2dae-q00006"><!-- dae-prol -->
+        <head xml:id="ja2dae-q00006-Hd1e101">Prologus</head>
+        <head xml:id="ja2dae-q00006-Hd1e103" type="question-title"/>
+        <p xml:id="ja2dae-q00006-d1e105">
+          <lb ed="#C" n="62"/>¶ LEEELVs proe a vc ToRTT A 
+          rp<lb ed="#C" n="63" break="no"/>ecclesie seu sacrorum conciliorum eam 
+          repre<lb ed="#C" n="64" break="no"/>sentantium editus a magistro Iacobo 
+          almain<lb ed="#C" n="65" break="no"/>senonensis diocesis doctore theologo / 
+          con<lb ed="#C" n="66" break="no"/>tra Thomam de vio / qui his diebus suis 
+          scri<lb ed="#C" n="67" break="no"/>ptis nisus est omnem ecclesie Christi sponse 
+          <lb ed="#C" n="68"/>potestatem eneruare. 
+        </p>
+        <p xml:id="ja2dae-q00006-d1e123">
+          <lb ed="#C" n="69"/>¶ Auctoritas ecclesie seu 
+          conci<lb ed="#C" n="70" break="no"/>liorum ad auctoritatem 
+          pape<lb ed="#C" n="71" break="no"/>comparatam.
+        </p>
+        <p xml:id="ja2dae-q00006-d1e132">
+          <pb ed="#P" n="734"/>
+          <cb ed="#P" n=""/>
+          <lb ed="#C" n="1"/>¶ Reuerendissimo in Christo patri domino Tristando de sale: ar senonensi 
+          <lb ed="#C" n="2"/>archiepiscopo Iacobus almain humilis doctor Parrhisiensis. Salutem. 
+          <lb ed="#C" n="3"/>Vod imprimis exoptabam reuerendissime in Christo pater domine senonensis 
+          <lb ed="#C" n="4"/>archiantistes michi hoc tempore sorte quadam obtigit argumentum scilicet 
+          <lb ed="#C" n="5"/>edendi quidpiam in assentatorias &amp; quasi quodam adulationis illitio summun 
+          <lb ed="#C" n="6"/>pontificem sibi nimis blandiendo demerentes doctrinas illius fratris Thome 
+          <lb ed="#C" n="7"/>de vio Caietani hominis alioquin eruditi nisi suam eruditionem assentationis macula 
+          <lb ed="#C" n="8"/>contaminasset &amp; nisi sacratissima illa concilia Constantiense &amp; Basiliense suis 
+          procaci<lb ed="#C" n="9" break="no"/>bus verbis infamare &amp; suggilare annisus esset. Cuius rationibus vt Diogenis instar 
+          do<lb ed="#C" n="10" break="no"/>lium aliquod aut vt Sisyphus saxum voluerem ne vnus inter tot operi intentissimos 
+          ces<lb ed="#C" n="11" break="no"/>sator esse viderer neu desidia aut inerti ocio contabescere atque in vmbraculis domesticis 
+          <lb ed="#C" n="12"/>(aliis ad rem attentissimis ) ignauiter consenescere Pro modulo meo vtcumque respondere 
+          <lb ed="#C" n="13"/>institui &amp; citra cuiuspiam assentationem maledicamque infamationem suas debilitare ymo 
+          <lb ed="#C" n="14"/>quoad potero confutare rationes &amp; gallicis s vt aiunt / armis suam arcem oppugnare: at quia 
+          <lb ed="#C" n="15"/>hii nostri codicelli parum me autore futuri sunt plausibiles opere precium est amplum 
+          <lb ed="#C" n="16"/>aliquod nomen augustumque pre se ferant cuius velut auspicio freti iamiam prodituri in 
+          lu<lb ed="#C" n="17" break="no"/>cem manusque hominum venturi ancipitem iudiciorum aleam secure experientur. Eam enim 
+          <lb ed="#C" n="18"/>esse libelli nostri rationem facile cognorim vt nisi magno aliquo patrocinio defendatur 
+          <lb ed="#C" n="19"/>vix eum ab calumnia deffendam. At cum mecum ipse animaduerterem cui nam istas nostrarum 
+          <lb ed="#C" n="20"/>vigiliarum primiciolas atitularem dicaremque visus es michi super omnes dignissimus 
+          do<lb ed="#C" n="21" break="no"/>mine Tristande archiantistes senonensis meritissime tum quod es litteratorum hominum 
+          <lb ed="#C" n="22"/>fotor precipuus &amp; amantissimus. tum quod elapsis diebus videor michi non spernendo 
+          <lb ed="#C" n="23"/>amoris loco apud te semper fuisse ac nunc etiam esse ita vt sperem neque verbo neque facto 
+          <lb ed="#C" n="24"/>opem tuam quotiens implorauero nullatenus michi de futuram. Eat igitur &amp; tuo 
+          pre<lb ed="#C" n="25" break="no"/>sidio suoque fulcimento munitus libellus iste in manus hominum quem sin tibi vni 
+          cordin<lb ed="#C" n="26" break="no"/>esse cognouero sum factus voti compos. In animo habens post hac in talibus materiis 
+          <lb ed="#C" n="27"/>tractandis &amp; conscribendis ingenioli vires nullatenus intermittere. Vale 
+        </p>
+        <p xml:id="ja2dae-q00006-d1e198">
+          <lb ed="#C" n="28"/>¶ Ad magnificentissimum eundemque suum tutelarem 
+          <lb ed="#C" n="29"/>dominum Senonene. archiepiscopum idem. 
+          <lb ed="#C" n="30"/>Hoc cape qui iusti prelum / qui semita 
+          veri<lb ed="#C" n="31" break="no"/>Hoc cape quiphebi gloria / cresus 
+          opum<lb ed="#C" n="32" break="no"/>ld placeat / domino res est generosa placere 
+          <lb ed="#C" n="33"/>ld placeat: pura que data mente: placent. 
+          <lb ed="#C" n="34"/>Donum tale meum est / mea sunt hec munera / dos est 
+          <lb ed="#C" n="35"/>Ingenium: vis: ars: littera diuitie 
+          <lb ed="#C" n="36"/>Nulla michi est auri scaturigo: tibi aurea diues 
+          <lb ed="#C" n="37"/>Assyrius mittat munera: mittat arabs. 
+          <lb ed="#C" n="38"/>Sincerum velle: exilis tamen arctaque res est. 
+          <lb ed="#C" n="39"/>Equentur primis vltima: magna 
+          dabo<lb ed="#C" n="40" break="no"/>Velle opibus confer: nam grata est sepe 
+          tonanti<lb ed="#C" n="41" break="no"/>Que vel ab exili: victima missa loco. 
+          <lb ed="#C" n="42"/>Rem cape / rem lauda: rem perlege / diues habebor. 
+          <lb ed="#C" n="43"/>Si michi clementi arriseris ore. vale.
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

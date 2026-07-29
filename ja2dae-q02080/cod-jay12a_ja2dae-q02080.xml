@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 6</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 6</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="743"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja2dae-q02080"><!-- dae-c6 -->
+        <head xml:id="ja2dae-q02080-Hd1e101">Caput 6</head>
+        <head xml:id="ja2dae-q02080-Hd1e103" type="question-title"/>
+        <p xml:id="ja2dae-q02080-d1e105">
+          <lb ed="#C" n="65"/>¶ Sextum capitulum in quo ostenditur 
+          <lb ed="#C" n="66"/>quibus immediate sit collata suprema 
+          po<lb ed="#C" n="67" break="no"/>testas ecclesiastica a Christo.
+        </p>
+        <p xml:id="ja2dae-q02080-d1e114">
+          <lb ed="#C" n="68"/>CONSEQVENTER 
+          VIDEN<lb ed="#C" n="69" break="no"/>dum est quibus sit immediate 
+          col<lb ed="#C" n="70" break="no"/>lata hec potestas ecclesiastica. &amp; 
+          <lb ed="#C" n="71"/>sit prima propositio. Immediate 
+          <lb ed="#C" n="72"/>a Christo collata est petro primo summo 
+          <lb ed="#C" n="73"/>potentifici. probatur primo: quia Mathei 
+          de<lb ed="#C" n="74" break="no"/>cimosexto postquam Petrus Christo 
+          sciscitanti<lb ed="#C" n="75" break="no"/>vos autem quem me esse dicitis 
+          responde<lb ed="#C" n="76" break="no"/>rat: tu es Christus filius dei viui: aliquibus 
+          <lb ed="#C" n="77"/>interpositis dicit ei Christus / dabo tibi 
+          cla<lb ed="#C" n="78" break="no"/>ues regni celorum: quodcunque ligaueris 
+          su<lb ed="#C" n="79" break="no"/>per terram erit ligatum &amp; in celis: &amp; 
+          quod<lb ed="#C" n="80" break="no"/>cunque solueris super terram erit solutum &amp; 
+          <lb ed="#C" n="81"/>in celis. ergo Christus cum fidelis sit &amp; 
+          seip<lb ed="#C" n="82" break="no"/>sum negare non possit aliquando contulit 
+          <lb ed="#C" n="83"/>claues regni celorum beato Petro: inter quas 
+          <lb ed="#C" n="84"/>ponitur potestas illa coherciua.
+        </p>
+        <p xml:id="ja2dae-q02080-d1e153">
+          ¶ 
+          Secun<lb ed="#C" n="85" break="no"/>do patet / quia a Christo dictum est beato 
+          <lb ed="#C" n="86"/>Petro. Pasce oues meas / pasce agnos meos 
+          <lb ed="#C" n="87"/>loannis vltimo. super quibus verbis dicit 
+          <lb ed="#C" n="88"/>glo. ord. pascere est Credentes ne deficiant 
+          <lb ed="#C" n="89"/>confortare / terrena subsidia si necesse est 
+          <lb ed="#C" n="90"/>prouidere / exempla virtutum prebere: 
+          ad<lb ed="#C" n="91" break="no"/>uersariis obsistere: peccantes corrigere. &amp; 
+          <lb ed="#C" n="92"/>istud vltimum notum est ad hanc coher¬ 
+          <pb ed="#P" n="744"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tiuam potestatem specctat. &amp; in hoc conue 
+          <lb ed="#C" n="2"/>niunt satis singuli doctores dicentes 
+          Chri<lb ed="#C" n="3" break="no"/>stum tunc eum fecisse suum generalem vicarium: 
+          <lb ed="#C" n="4"/>&amp; ad hoc adducunt innumeras auctoritates 
+        </p>
+        <p xml:id="ja2dae-q02080-d1e187">
+          <lb ed="#C" n="5"/>¶ Secunda propositio: Christus hanc 
+          po<lb ed="#C" n="6" break="no"/>testatem immiediate contulit ecclesie: 
+          capien<lb ed="#C" n="7" break="no"/>do ecclesiam pro collatione omnium 
+          fide<lb ed="#C" n="8" break="no"/>lium siue pro collatione omnium 
+          prelato<lb ed="#C" n="9" break="no"/>rum maiorum &amp; minorum qui succedunt 
+          <lb ed="#C" n="10"/>apostolis &amp; discipulis / siue pro concilio 
+          ge<lb ed="#C" n="11" break="no"/>nerali ecclesiam representante. Probatur 
+          per<lb ed="#C" n="12" break="no"/>illud Christi Mathei decimooctauo 
+          preal<lb ed="#C" n="13" break="no"/>legatum. Si peccauerit in te frater tuus &amp;c. 
+          <lb ed="#C" n="14"/>vbi precipit Christus nolentem corrigi ad 
+          <lb ed="#C" n="15"/>fraternam correctionem denunciare ecclesie: 
+          <lb ed="#C" n="16"/>&amp; si ecclesie monitioni non obtemperet 
+          ex<lb ed="#C" n="17" break="no"/>communicandum: &amp; dat ecclesie auctorita 
+          <lb ed="#C" n="18"/>tem excommunicandi dicens quecumque liga 
+          <lb ed="#C" n="19"/>ueritis &amp;c. &amp; quod de ecclesia prout est 
+          plu<lb ed="#C" n="20" break="no"/>rium collectio intelligatur. Patet / ex eo quod 
+          <lb ed="#C" n="21"/>postquam dixit dic ecclesie &amp; si non audierit 
+          ec<lb ed="#C" n="22" break="no"/>clesiam sit tibi sicut ethnicus &amp; publicanus 
+          <lb ed="#C" n="23"/>Statim subiunxit pluraliter / quecunque liga 
+          <lb ed="#C" n="24"/>ueritis super terram &amp;c. ergo non capit 
+          ibi<lb ed="#C" n="25" break="no"/>ecclesiam pro vnico supposito: sed pro pluri 
+          <lb ed="#C" n="26"/>bus. &amp; quod non intelligat de ligatione &amp; 
+          so<lb ed="#C" n="27" break="no"/>lutione in foro secreto &amp; penitentiali: vt 
+          di<lb ed="#C" n="28" break="no"/>tit de Palude in suo tractatu de ista materia 
+          <lb ed="#C" n="29"/>manifeste patet ex precedentibus. Nam in 
+          <lb ed="#C" n="30"/>foro secreto nullus debet peccatum 
+          alteri<lb ed="#C" n="31" break="no"/>us deferre seu reuelare nisi quando esset 
+          pec<lb ed="#C" n="32" break="no"/>cati proprii circunstantia mutans speciem &amp; 
+          <lb ed="#C" n="33"/>non posset proprium confiteri sine 
+          reuela<lb ed="#C" n="34" break="no"/>tione alieni. Sed Christus iniungit ibi 
+          alie<lb ed="#C" n="35" break="no"/>num peccatum deferri &amp; reuelari: &amp; eum 
+          cu<lb ed="#C" n="36" break="no"/>ius est peccatum ligari aut solui: ergo 
+          loqui<lb ed="#C" n="37" break="no"/>tur de ligatione &amp; solutione in foro 
+          publi<lb ed="#C" n="38" break="no"/>co &amp; exteriori. Secundo probatur per illud 
+          <lb ed="#C" n="39"/>quod scribitur actuum decimoquinto. in 
+          <lb ed="#C" n="40"/>quo capitulo narratur quomodo in 
+          conci<lb ed="#C" n="41" break="no"/>lio apostolorum &amp; seniorum proposita fuit 
+          <lb ed="#C" n="42"/>questio de cessatione legalium: &amp; an 
+          conuer<lb ed="#C" n="43" break="no"/>si ex gentibus circuncidendi essent. Placuit 
+          <lb ed="#C" n="44"/>apostolis &amp; senioribus cum omni ecclesia 
+          <lb ed="#C" n="45"/>eligere viros ex eis: &amp; mittere antiochiam 
+          <lb ed="#C" n="46"/>cum Paulo &amp; Bamnaba:ludam qui cogno 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>minabatur barsabas &amp; Sylam. Viros primmos 
+          <lb ed="#C" n="48"/>in fratribus scribentes per manus eorum 
+          a<lb ed="#C" n="49" break="no"/>postoli &amp; seniores fratres &amp;c. &amp; aliquibus 
+          <lb ed="#C" n="50"/>interpositis subiungitur conclusio illius 
+          con<lb ed="#C" n="51" break="no"/>cilii. Visum est spiritui sancto &amp; nobis 
+          ni<lb ed="#C" n="52" break="no"/>chil imponere vltra vobis oneris quam hec 
+          ne<lb ed="#C" n="53" break="no"/>cessaria: vt abstineatis vos ab immolatis 
+          si<lb ed="#C" n="54" break="no"/>mulacrorum: &amp; sanguine suffocato: &amp; 
+          for<lb ed="#C" n="55" break="no"/>nicatione. Vbi non dicitur Petrum hoc 
+          im<lb ed="#C" n="56" break="no"/>posuisse quamuis esset presens / sed totum aposto 
+          <lb ed="#C" n="57"/>lorum &amp; seniorum concilium: ergo penes 
+          <lb ed="#C" n="58"/>ecclesiam est potestas statuendi seu 
+          precipi<lb ed="#C" n="59" break="no"/>endi que ad potestatem iurisditionis spectat. 
+          <lb ed="#C" n="60"/>Tertio probatur auctoritate Gregorii que 
+          <lb ed="#C" n="61"/>ponitur in capitulo sicut sancti. Sicut sancti 
+          <lb ed="#C" n="62"/>euangelii quattuor libri: sic quattuor 
+          conci<lb ed="#C" n="63" break="no"/>lia suscipere &amp; venerari me fateor: Nicenum: 
+          <lb ed="#C" n="64"/>Constantinopolitanum. Ephesinum: &amp; 
+          Cal<lb ed="#C" n="65" break="no"/>cedonense. &amp; in fine redditur causa: quia dum 
+          <lb ed="#C" n="66"/>vniuersali sunt constituta consensu se &amp; non 
+          <lb ed="#C" n="67"/>illa destruit quosquis praesumit absoluere quos 
+          <lb ed="#C" n="68"/>ligant: aut religare quos absoluunt. Non 
+          di<lb ed="#C" n="69" break="no"/>citur enim quia dum petri aut summi 
+          pon<lb ed="#C" n="70" break="no"/>tificis consensu constituta sunt: nec dicitur 
+          <lb ed="#C" n="71"/>quos summus pontifex ligat: sed quos 
+          pa<lb ed="#C" n="72" break="no"/>tres ligant. Ad hoc est capitulum Becreuit 
+          <lb ed="#C" n="73"/>octuagesimaoctaua distinctione: vbi 
+          dici<lb ed="#C" n="74" break="no"/>tur Decreuit sancta synodus: &amp; non dicitur 
+          <lb ed="#C" n="75"/>Decreuit summus pontifex: ad denotandum 
+          <lb ed="#C" n="76"/>quod auctoritas diffinitiua apud synodum 
+          re<lb ed="#C" n="77" break="no"/>sidet. &amp; capitulum Nimis de iure iurando: 
+          <lb ed="#C" n="78"/>vbi summus pontifex auctoritate sacri 
+          con<lb ed="#C" n="79" break="no"/>cilii: &amp; non auctoritate propria / ne clerici per 
+          <lb ed="#C" n="80"/>sonis secularibus prestare iuramentum fideli 
+          <lb ed="#C" n="81"/>tatis cogantur a quibus nil temporale obti 
+          <lb ed="#C" n="82"/>nent. Quarto / ecclesia potest elargiri indul 
+          <lb ed="#C" n="83"/>gentias quod spectat ad claues fori 
+          exterio<lb ed="#C" n="84" break="no"/>ris: ergo ecclesia habet illas claues. probatur 
+          <lb ed="#C" n="85"/>antecedens. Dantur indulgentie de 
+          thesau<lb ed="#C" n="86" break="no"/>ro ecclesie &amp; non de thesauro pape: ergo 
+          ec<lb ed="#C" n="87" break="no"/>clesia a fortiori potest eas dare quam papa. Item 
+          <lb ed="#C" n="88"/>potest concilium representans ecclesiam 
+          con<lb ed="#C" n="89" break="no"/>dere canones sententie late depositionis &amp; 
+          <lb ed="#C" n="90"/>excommunicationis: vt patet de 
+          carthagi<lb ed="#C" n="91" break="no"/>nensi concilio octauo. vt scribitur in cap. 
+          Pla<lb ed="#C" n="92" break="no"/>cuit viii. qu prima. Pacuit vt quicumque abp im¬ 
+          <pb ed="#P" n="745"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>peratore cognitionem iudiciorum publicorum 
+          <lb ed="#C" n="2"/>petierit honore proprio priuetur. Item potest 
+          <lb ed="#C" n="3"/>aliquem destituere quod est iurisditionis: 
+          <lb ed="#C" n="4"/>vt patet per capitulum ex gestis de clericis 
+          <lb ed="#C" n="5"/>non residentibus: vbi dicitur in synodo Ana 
+          <lb ed="#C" n="6"/>stasius cardinalis praesbyter tituli beati 
+          Mar<lb ed="#C" n="7" break="no"/>celli ab omnibus canonice est depositus: eo 
+          <lb ed="#C" n="8"/>quod parrochiam suam per annos quinque contra sta 
+          <lb ed="#C" n="9"/>tuta deseruit. vbi non dicitur a solo 
+          papa<lb ed="#C" n="10" break="no"/>depositum esse. Hanc materiam latissime 
+          tra<lb ed="#C" n="11" break="no"/>ctat Gofredus de monte electo abbas 
+          sancti<lb ed="#C" n="12" break="no"/>honorati insule Lirinensis in tractatu quem 
+          <lb ed="#C" n="13"/>edidit tempore concilii Basiliensis: discur 
+          <lb ed="#C" n="14"/>rendo per singulos iurisditionis actus: 
+          pu<lb ed="#C" n="15" break="no"/>ta per excommunicationes / indulgentias / 
+          dis<lb ed="#C" n="16" break="no"/>pensationes / canonum editiones / &amp; sic 
+          de<lb ed="#C" n="17" break="no"/>aliis que ibidem latissime poteris videre. 
+          <lb ed="#C" n="18"/>Ex his omnibus sequitur correlarie 
+          confor<lb ed="#C" n="19" break="no"/>miter ad Ioannem de iarsono: quod per hec 
+          ver<lb ed="#C" n="20" break="no"/>ba: dic ecclesie / data est ecclesie &amp; concilio 
+          <lb ed="#C" n="21"/>generali cognoscendi potestas. &amp; per 
+          ver<lb ed="#C" n="22" break="no"/>ba sequentia / si non audierit ecclesiam &amp;c. 
+          da<lb ed="#C" n="23" break="no"/>ta est cognitione preuia sententiandi 
+          pote<lb ed="#C" n="24" break="no"/>stas: &amp; non optemperantes sententie pena 
+          mul<lb ed="#C" n="25" break="no"/>ctandi. &amp; per verba sequentia: quecunque 
+          li<lb ed="#C" n="26" break="no"/>gaueritis &amp;c. Data est primo ecclesie 
+          pote<lb ed="#C" n="27" break="no"/>stas aliquem ligandi excommunicatione: &amp; ab 
+          <lb ed="#C" n="28"/>eadem soluendi. Data est secundo potestas 
+          <lb ed="#C" n="29"/>aliquem ligandistatuto seu praecepto cui 
+          obe<lb ed="#C" n="30" break="no"/>dire tenetur quilibet pro rationabili causa: 
+          <lb ed="#C" n="31"/>&amp; pro simili causa eum soluendi ab eodem 
+          <lb ed="#C" n="32"/>precepto: &amp; ibi fundatur potestas 
+          dispen<lb ed="#C" n="33" break="no"/>sandi. Data est tertio potestas aliquem 
+          li<lb ed="#C" n="34" break="no"/>gandi ad penam temporalem pro crimine 
+          <lb ed="#C" n="35"/>&amp; ab eadem pro rationabili causa 
+          soluendi<lb ed="#C" n="36" break="no"/>per indulgentiarum largitionem. Data est 
+          <lb ed="#C" n="37"/>quarto potestas aliquem alligandi 
+          anima<lb ed="#C" n="38" break="no"/>rum cure quam si sumpserit iuxta dictum 
+          sa<lb ed="#C" n="39" break="no"/>pientis in prouerbiis. lllaqueatus est verbis 
+          <lb ed="#C" n="40"/>oris sui: &amp; captus propriis sermonibus: &amp; 
+          <lb ed="#C" n="41"/>eundem pro rationabili causa ab eadem 
+          cu<lb ed="#C" n="42" break="no"/>ra soluendi: vt infra magis declarabitur. &amp; 
+          <lb ed="#C" n="43"/>sequitur iterum quod in ecclesia est potestas 
+          le<lb ed="#C" n="44" break="no"/>gissatiua contra Thomam deuio suo 
+          duo<lb ed="#C" n="45" break="no"/>decimo capitulo. &amp; istud deducetur 
+          infra<lb ed="#C" n="46" break="no"/>magis. Depotestate immediate data apo¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>stolis loquendo semper deista potestate 
+          iu<lb ed="#C" n="48" break="no"/>risdictionis pro nunc omitto. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

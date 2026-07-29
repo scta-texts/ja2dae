@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="735"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja2dae-q00144"><!-- dae-c1 -->
+        <head xml:id="ja2dae-q00144-Hd1e101">Caput 1</head>
+        <head xml:id="ja2dae-q00144-Hd1e103" type="question-title"/>
+        <p xml:id="ja2dae-q00144-d1e105">
+          <pb ed="#P" n="735"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>¶ PRMVM CAPITVLVM 
+          <lb ed="#C" n="2"/>In quo tractatur de origine 
+          iurisdi<lb ed="#C" n="3" break="no"/>ctionis ciuilis: vt per eius 
+          compa<lb ed="#C" n="4" break="no"/>rationem notificetur iurisdictio 
+          ec<lb ed="#C" n="5" break="no"/>clesiastica. 
+        </p>
+        <p xml:id="ja2dae-q00144-d1e123">
+          <lb ed="#C" n="6"/>
+          VEMAb<lb ed="#C" n="7" break="no"/>modum deus 
+          <lb ed="#C" n="8"/>nature auctor 
+          <lb ed="#C" n="9"/>hominem 
+          con<lb ed="#C" n="10" break="no"/>didit cum 
+          na<lb ed="#C" n="11" break="no"/>turali iure 
+          seu<lb ed="#C" n="12" break="no"/>potestate eaquoe 
+          <lb ed="#C" n="13"/>sue 
+          sustentati<lb ed="#C" n="14" break="no"/>oni ac 
+          conser<lb ed="#C" n="15" break="no"/>uationi 
+          neces<lb ed="#C" n="16" break="no"/>saria sunt sumendi nec non &amp; ea que 
+          noci<lb ed="#C" n="17" break="no"/>ua sunt repellendi. Super quo iure fundatur 
+          <lb ed="#C" n="18"/>potestas eum qui iniuste aggreditur 
+          interi<lb ed="#C" n="19" break="no"/>mendi si seruetur moderamen inculpate 
+          tu<lb ed="#C" n="20" break="no"/>tele quauis oppositum dogmatiset de 
+          anco<lb ed="#C" n="21" break="no"/>na in suo tractatu de potestate ecclesi astica 
+          <lb ed="#C" n="22"/>cuius rationes nunc omitto cum non sit hec 
+          <lb ed="#C" n="23"/>materia presentis speculationis. Similiter &amp; 
+          <lb ed="#C" n="24"/>communitas quelibet aliquorum adinuicem 
+          <lb ed="#C" n="25"/>ciuiliter conuersantium qui iuxta dictum 
+          <lb ed="#C" n="26"/>Pauli ad Romanos. xii. velut vnum corpus 
+          <lb ed="#C" n="27"/>est cuius singuli alter alterius sunt membra 
+          <lb ed="#C" n="28"/>naturalem habet potestatem se non solum 
+          <lb ed="#C" n="29"/>inesse verum etiam in esse pacifico 
+          conser<lb ed="#C" n="30" break="no"/>uandi ad quem spectat eos quorum vita est 
+          <lb ed="#C" n="31"/>in perturbationem eius etiam per mortem 
+          <lb ed="#C" n="32"/>prescindere. &amp; istud deduci potest ex sancto 
+          <lb ed="#C" n="33"/>Thoma secunda secunde questione sexage 
+          <lb ed="#C" n="34"/>sima quarta. Omnis pars ordinatur ad 
+          to<lb ed="#C" n="35" break="no"/>tum cuius est pars velut imperfectum ad 
+          per<lb ed="#C" n="36" break="no"/>fectum / &amp; si saluti totius corporis expediat 
+          <lb ed="#C" n="37"/>abscissio alicuius membri: puta quia est 
+          pu<lb ed="#C" n="38" break="no"/>tridum aut ceterorum infectiuum: in 
+          toto<lb ed="#C" n="39" break="no"/>corpore residet auctoritas illud 
+          prescinden<lb ed="#C" n="40" break="no"/>di. Cum ergo quelibet persona singularis 
+          <lb ed="#C" n="41"/>comparatur ad totam communitatem sicut 
+          <lb ed="#C" n="42"/>pars ad totum. Ideo si aliquis si perniciosus in 
+          <lb ed="#C" n="43"/>communitate laudabiliter a 
+          communita<lb ed="#C" n="44" break="no"/>te interimitur. Et istud idem ostenditur sic. 
+          Con<lb ed="#C" n="45" break="no"/>munitas confert principi auctoritatem 
+          oc<lb ed="#C" n="46" break="no"/>cidendi eos quorum vita in perniciem rei¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>publice cedit: ergo illa auctoritas est per 
+          pri<lb ed="#C" n="48" break="no"/>us in communitate cum nemo alteri det quod 
+          <lb ed="#C" n="49"/>non habet. Et antecedens notum est cum 
+          prin<lb ed="#C" n="50" break="no"/>ceps a se auctoritatem illam non habeat nec 
+          <lb ed="#C" n="51"/>habet eam immediate a deo saltem vt in 
+          plu<lb ed="#C" n="52" break="no"/>ribus. Nam vt dicunt doctores presertim 
+          <lb ed="#C" n="53"/>Durandus in tractatu de iurisdictione 
+          eccle<lb ed="#C" n="54" break="no"/>siastica. Non est intelligendum quod 
+          auctori<lb ed="#C" n="55" break="no"/>tas regis secularis sit a deo sic quod immediate 
+          <lb ed="#C" n="56"/>eam alicui commiserit regulariter: sed quia 
+          <lb ed="#C" n="57"/>secundum rectam rationem quam deus 
+          ho<lb ed="#C" n="58" break="no"/>minibus indidit est alicui commissa &amp; non 
+          <lb ed="#C" n="59"/>videtur cum non sit a deo immediate 
+          com<lb ed="#C" n="60" break="no"/>missa a quo sit principi collata nisi ab ipsa 
+          con<lb ed="#C" n="61" break="no"/>munitate: igitur assum ptum verum. Ex 
+          an<lb ed="#C" n="62" break="no"/>te dictis inferuntur aliqua correlaria. Primum 
+          <lb ed="#C" n="63"/>est: primaria potestas iurisdictionis 
+          coherci<lb ed="#C" n="64" break="no"/>ua etiam vsque ad mortem infligendam non 
+          <lb ed="#C" n="65"/>est quantum ad eius institutionem pure 
+          positi<lb ed="#C" n="66" break="no"/>ua. Quanuis eius communicatio certe 
+          per<lb ed="#C" n="67" break="no"/>sone vt puta regi aut certis personis de 
+          con<lb ed="#C" n="68" break="no"/>munitate paucis aut pluribus qui eam 
+          re<lb ed="#C" n="69" break="no"/>gunt aristocratice aut thimocratice sit 
+          posi<lb ed="#C" n="70" break="no"/>tiua. Et istud manifeste ostenditur: quia hoc 
+          <lb ed="#C" n="71"/>preceptum non occides cum sit de iure 
+          na<lb ed="#C" n="72" break="no"/>turali ab eo nullus potest excipi casus per 
+          <lb ed="#C" n="73"/>quodcumque ius positiuum saltem humanum. 
+          <lb ed="#C" n="74"/>cum humana potestas supra ius nature non 
+          <lb ed="#C" n="75"/>existat ergo primaria potestas occidendi non 
+          <lb ed="#C" n="76"/>est positiua humana sed naturalis. 
+          Secun<lb ed="#C" n="77" break="no"/>dum correlarium est. Nulla communitas 
+          <lb ed="#C" n="78"/>perfecta hanc potestatem a se abdicare 
+          po<lb ed="#C" n="79" break="no"/>test sicut nec singularis homo quam habet 
+          <lb ed="#C" n="80"/>potestatem ad se conseruandum immo nec 
+          <lb ed="#C" n="81"/>ea priuari potest nisi a deo. &amp; huius 
+          senten<lb ed="#C" n="82" break="no"/>tie videtur esse glosa vicesima tercia 
+          questi<lb ed="#C" n="83" break="no"/>one tercia in capitulo ostendit in qua sic 
+          di<lb ed="#C" n="84" break="no"/>citur. Populus bene habet iurisdictionem 
+          <lb ed="#C" n="85"/>licet dicat lex quod transtulit ius suum in 
+          im<lb ed="#C" n="86" break="no"/>peratorem. Nam si ciuitas vel populus non 
+          <lb ed="#C" n="87"/>haberet iurisdictionem quare puniretur 
+          pro<lb ed="#C" n="88" break="no"/>pter defectum iudicis. vt vicesima tertia 
+          quan<lb ed="#C" n="89" break="no"/>stione secunda capitulo dominus vbi 
+          dici<lb ed="#C" n="90" break="no"/>tur. Ciuitas petenda est que vel vindicare 
+          <lb ed="#C" n="91"/>neglexerit quod a suis improbe factum est 
+          <lb ed="#C" n="92"/>vel reddere quod per iniurias ablatum est. 
+          <pb ed="#P" n="736"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sertium correlarium tota communitas pertantem 
+          <lb ed="#C" n="2"/>habet super principem ab ea constitutum 
+          <lb ed="#C" n="3"/>qua eum si non in edificationem sed 
+          destru<lb ed="#C" n="4" break="no"/>ctionem policie rex regat deponere potest 
+          <lb ed="#C" n="5"/>alias non esset in ea sufficiens potestas se 
+          con<lb ed="#C" n="6" break="no"/>seruandi: &amp; ista potestate gallorum 
+          com<lb ed="#C" n="7" break="no"/>munitas quondam vsa regem suum 
+          deposu<lb ed="#C" n="8" break="no"/>it non tam pro criminibus quam pro eo quod 
+          tan<lb ed="#C" n="9" break="no"/>to regimini inutilis esset vt habet glosa 
+          ca<lb ed="#C" n="10" break="no"/>pitulo alius decima quinta questione sexta 
+          <lb ed="#C" n="11"/>vbi dicitur quod cacharias regem Francorum 
+          <lb ed="#C" n="12"/>deposuit: habet glosa id est deponentibus 
+          <lb ed="#C" n="13"/>consensit. Hac eadem potestate vsi filii isra 
+          <lb ed="#C" n="14"/>el recesserunt a roboan qui erat salomonis 
+          <lb ed="#C" n="15"/>naturalis successor eligentes in regem 
+          super<lb ed="#C" n="16" break="no"/>se leroboan vt patet tertii regum 
+          duodeci<lb ed="#C" n="17" break="no"/>mo &amp; quamuis super aliquem populum a deo 
+          <lb ed="#C" n="18"/>acceperunt aliqui iurisditionem ciuilem 
+          im<lb ed="#C" n="19" break="no"/>mediate vt videtur probabile de Saule &amp; 
+          <lb ed="#C" n="20"/>Dauid nichilominus semper toti 
+          commu<lb ed="#C" n="21" break="no"/>nitati fuerunt subiecticasu quo in 
+          destructi<lb ed="#C" n="22" break="no"/>onem eius regerent.
+        </p>
+        <p xml:id="ja2dae-q00144-d1e368">
+          ¶ Quartum 
+          correlari<lb ed="#C" n="23" break="no"/>um non eo dicitur politia aliqua regalis quia 
+          <lb ed="#C" n="24"/>vnicus ei presit qui sit cota communitate in 
+          <lb ed="#C" n="25"/>iurisditione maior nec ei quouis modo sub 
+          <lb ed="#C" n="26"/>iectus sed solum propter hanc causam quia 
+          <lb ed="#C" n="27"/>vnicus preest qui in quemlibet alterum de 
+          con<lb ed="#C" n="28" break="no"/>munitate iurisditionem habet &amp; est eo 
+          su<lb ed="#C" n="29" break="no"/>perior / &amp; hoc minime reperitur in policia 
+          <lb ed="#C" n="30"/>thimocratica aut aristocrathica / nec 
+          conueni<lb ed="#C" n="31" break="no"/>ens foret aliquem vnum taliter 
+          communi<lb ed="#C" n="32" break="no"/>tati prefici qui esset ea tota in omni casu 
+          su<lb ed="#C" n="33" break="no"/>perior nisi talis foret indeuialis 
+          quemadmo<lb ed="#C" n="34" break="no"/>dum de Christo censetur qui communitatem 
+          <lb ed="#C" n="35"/>regere posset secundum voluntatem &amp; non 
+          <lb ed="#C" n="36"/>secundum legem. &amp; tunc esset policia illa 
+          per<lb ed="#C" n="37" break="no"/>fecte regalis.
+        </p>
+        <p xml:id="ja2dae-q00144-d1e404">
+          ¶ Quintum correlarium est. 
+          <lb ed="#C" n="38"/>Falsum est illud scoti distinctionis decime 
+          <lb ed="#C" n="39"/>quinte questionins tertie quod non licet 
+          quen<lb ed="#C" n="40" break="no"/>quam occidere auctoritate publica nisi in casibus 
+          <lb ed="#C" n="41"/>exceptis a deo ab isto precepto non occides 
+          <lb ed="#C" n="42"/>si intelligat de exemptione facta per ius 
+          di<lb ed="#C" n="43" break="no"/>uinum positiuum qualia erant iudicialia 
+          ve<lb ed="#C" n="44" break="no"/>teris testamenti sicut videtur pretendere quia 
+          <lb ed="#C" n="45"/>tunc tempore legis nature non licuisset 
+          quen<lb ed="#C" n="46" break="no"/>quam interficere / cum tunc nondum esset ius di¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>uinum positiuum nec gentilibus tempore 
+          <lb ed="#C" n="48"/>legis mosayce licuisset aliquem interimere 
+          <lb ed="#C" n="49"/>cum eis illa lex non esset data. Similiter in 
+          <lb ed="#C" n="50"/>lege euangelica non esset in principibus 
+          li<lb ed="#C" n="51" break="no"/>citum aliquem ad mortem damnare saltem 
+          <lb ed="#C" n="52"/>nisi pro homicidio / cum lex vetus sit reuo 
+          <lb ed="#C" n="53"/>cata &amp; euangelium nullume xcipiat casum. 
+          <lb ed="#C" n="54"/>nisi dixeris homicidium exceptum fuisse Ma 
+          <lb ed="#C" n="55"/>thei vicesimo sexto. Omnes qui gladium 
+          <lb ed="#C" n="56"/>acceperint / gladio peribunt. Si autem intel 
+          <lb ed="#C" n="57"/>ligat de exemptis a deo perius naturale non 
+          <lb ed="#C" n="58"/>facio difficultatem: sed tuncnulla est eius 
+          per<lb ed="#C" n="59" break="no"/>batio ad probandum quod pro simplici furto 
+          <lb ed="#C" n="60"/>non licet interficere. Ex omnibus his facile 
+          <lb ed="#C" n="61"/>est videre quo modo potestas qua rex vtitur 
+          <lb ed="#C" n="62"/>est potestas communitatis: hinc auctoritate 
+          <lb ed="#C" n="63"/>publica dicitur agere &amp; hanc obrem 
+          Quil<lb ed="#C" n="64" break="no"/>lermus parrhisienem. dicit dominium principum 
+          <lb ed="#C" n="65"/>esse ministeriale. Consequenter facile est 
+          vi<lb ed="#C" n="66" break="no"/>dere quod principatus regalis &amp; principatus 
+          ari<lb ed="#C" n="67" break="no"/>stocrathicus &amp; principatus thimocratichus 
+          <lb ed="#C" n="68"/>non differunt inter se quia sintdiuerse potestates 
+          <lb ed="#C" n="69"/>cum idem obiectum penitus habeant: sed 
+          pro<lb ed="#C" n="70" break="no"/>pter diuersitatem subiectorum. Sed quia 
+          de<lb ed="#C" n="71" break="no"/>hac potestate ciuili in hoc tractatu nichil intem 
+          <lb ed="#C" n="72"/>do pricipaliter dicereppterea hec sufficiant. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>
